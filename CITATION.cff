@@ -1,0 +1,70 @@
+cff-version: 1.2.0
+message: "If you use Autoref in work you publish, please cite the Autoref preprint."
+title: "Autoref: transcript and fusion discovery from long-read RNA alignments"
+abstract: >-
+  Autoref finds the transcripts absent in a reference annotation. It
+  assembles them from long reads aligned to the genome, selects or discards
+  each one by a set of rules against the annotation, and writes the enhanced
+  annotation back with the new transcripts added, every original annotated
+  record kept. Junctions between two parts of one read (fusions, inversions,
+  back-splices) are reported in a table of their own. The output is the same
+  across runs and thread counts.
+type: software
+version: 1.9.4
+license: CC-BY-NC-ND-4.0
+repository-artifact: "https://github.com/Arnaroo/Autoref/releases/tag/v1.9.4"
+url: "https://biocodecs.org/tools"
+authors:
+  - name: "Biocodecs"
+  - name: "Arnaroo Ribologicals"
+  - name: "COMPASS"
+contact:
+  - family-names: "Shirokikh"
+    given-names: "Nikolay"
+    email: "nikolay.shirokikh@uwa.edu.au"
+    orcid: "https://orcid.org/0000-0001-8249-358X"
+    affiliation: "ACRTC, The University of Western Australia"
+  - family-names: "Cleynen"
+    given-names: "Alice"
+    orcid: "https://orcid.org/0000-0001-8083-0204"
+    affiliation: "CNRS"
+preferred-citation:
+  type: article
+  title: "Adding new transcripts and fusion junctions to reference annotations from nanopore direct RNA reads with Autoref"
+  journal: "bioRxiv"
+  year: 2026
+  authors:
+    - family-names: "Shirokikh"
+      given-names: "Nikolay E."
+      orcid: "https://orcid.org/0000-0001-8249-358X"
+    - family-names: "Sathishkumar"
+      given-names: "Pratosh"
+      orcid: "https://orcid.org/0009-0008-0386-5743"
+    - family-names: "Dao"
+      given-names: "Bac"
+    - family-names: "Mahmud"
+      given-names: "Shafi"
+    - family-names: "Chowdhury"
+      given-names: "Faiza"
+    - family-names: "Ravindran"
+      given-names: "Agin"
+    - family-names: "Rudler"
+      given-names: "Danielle"
+      orcid: "https://orcid.org/0000-0002-5540-6548"
+    - family-names: "Zuber"
+      given-names: "Hélène"
+    - family-names: "Gagliardi"
+      given-names: "Dominique"
+    - family-names: "Weatheritt"
+      given-names: "Robert J."
+      orcid: "https://orcid.org/0000-0003-3716-1783"
+    - family-names: "Cleynen"
+      given-names: "Alice"
+      orcid: "https://orcid.org/0000-0001-8083-0204"
+keywords:
+  - transcript discovery
+  - long-read RNA sequencing
+  - nanopore direct RNA
+  - genome annotation
+  - fusion transcripts
+  - circular RNA
