@@ -1,0 +1,73 @@
+spikein_family	run	output	parameter_set	multi_exon_models	models_matching_annotated_chain	annotated_multi_exon_transcripts	expressed	expressed_and_recovered	recall_hits	recall_n	recall	recall_ci95_low	recall_ci95_high	precision_hits	precision_n	precision	precision_ci95_low	precision_ci95_high	precision_note	how_obtained
+sequins (chrIS)	first run	Autoref operating point	fixed line	37	11	152	11	11	11	11	1.000	0.741	1.000	11	37	0.297	0.175	0.458		record
+sequins (chrIS)	second run (top-up)	Autoref operating point	fixed line	384	68	152	69	68	68	69	0.986	0.922	0.997	68	384	0.177	0.142	0.218		record
+sequins (chrIS)	both runs summed	Autoref operating point	fixed line	421	79	152	80	79	79	80	0.988	0.933	0.998	79	421	0.188	0.153	0.228		sum of the two runs' counts
+sequins (chrIS)	first run	IsoQuant 3.6.2	fixed line	8	7	152	11	7	7	11	0.636	0.354	0.848	7	8	0.875	0.529	0.978		record
+sequins (chrIS)	second run (top-up)	IsoQuant 3.6.2	fixed line	70	60	152	69	59	59	69	0.855	0.753	0.919	60	70	0.857	0.757	0.921		record
+sequins (chrIS)	both runs summed	IsoQuant 3.6.2	fixed line	78	67	152	80	66	66	80	0.825	0.727	0.893	67	78	0.859	0.765	0.919		sum of the two runs' counts
+sequins (chrIS)	first run	IsoQuant 3.6.2	authors' parameters	8	7	152	11	7	7	11	0.636	0.354	0.848	7	8	0.875	0.529	0.978		record
+sequins (chrIS)	second run (top-up)	IsoQuant 3.6.2	authors' parameters	70	60	152	69	59	59	69	0.855	0.753	0.919	60	70	0.857	0.757	0.921		record
+sequins (chrIS)	both runs summed	IsoQuant 3.6.2	authors' parameters	78	67	152	80	66	66	80	0.825	0.727	0.893	67	78	0.859	0.765	0.919		sum of the two runs' counts
+sequins (chrIS)	first run	StringTie2 2.2.3	fixed line (its authors' parameters the same)	13	9	152	11	8	8	11	0.727	0.434	0.903	9	13	0.692	0.424	0.873		record
+sequins (chrIS)	second run (top-up)	StringTie2 2.2.3	fixed line (its authors' parameters the same)	85	67	152	69	64	64	69	0.928	0.841	0.969	67	85	0.788	0.690	0.862		record
+sequins (chrIS)	both runs summed	StringTie2 2.2.3	fixed line (its authors' parameters the same)	98	76	152	80	72	72	80	0.900	0.815	0.948	76	98	0.776	0.683	0.847		sum of the two runs' counts
+sequins (chrIS)	first run	FLAIR 2.0.0	fixed line	0	0	152	11	0	0	11	0.000	0.000	0.259	0	0				no multi-exon model	record
+sequins (chrIS)	second run (top-up)	FLAIR 2.0.0	fixed line	0	0	152	69	0	0	69	0.000	0.000	0.053	0	0				no multi-exon model	record
+sequins (chrIS)	both runs summed	FLAIR 2.0.0	fixed line	0	0	152	80	0	0	80	0.000	0.000	0.046	0	0				no multi-exon model	sum of the two runs' counts
+sequins (chrIS)	first run	FLAIR 2.0.0	authors' parameters	0	0	152	11	0	0	11	0.000	0.000	0.259	0	0				no multi-exon model	record
+sequins (chrIS)	second run (top-up)	FLAIR 2.0.0	authors' parameters	0	0	152	69	0	0	69	0.000	0.000	0.053	0	0				no multi-exon model	record
+sequins (chrIS)	both runs summed	FLAIR 2.0.0	authors' parameters	0	0	152	80	0	0	80	0.000	0.000	0.046	0	0				no multi-exon model	sum of the two runs' counts
+sequins (chrIS)	first run	Bambu 3.12.1	fixed line	0	0	152	11	0	0	11	0.000	0.000	0.259	0	0				no multi-exon model	record
+sequins (chrIS)	second run (top-up)	Bambu 3.12.1	fixed line	21	17	152	69	17	17	69	0.246	0.160	0.360	17	21	0.810	0.600	0.923		record
+sequins (chrIS)	both runs summed	Bambu 3.12.1	fixed line	21	17	152	80	17	17	80	0.212	0.137	0.314	17	21	0.810	0.600	0.923		sum of the two runs' counts
+sequins (chrIS)	first run	Bambu 3.12.1	authors' parameters	2	2	152	11	2	2	11	0.182	0.051	0.477	2	2	1.000	0.342	1.000		record
+sequins (chrIS)	second run (top-up)	Bambu 3.12.1	authors' parameters	34	29	152	69	29	29	69	0.420	0.311	0.538	29	34	0.853	0.699	0.936		record
+sequins (chrIS)	both runs summed	Bambu 3.12.1	authors' parameters	36	31	152	80	31	31	80	0.388	0.288	0.497	31	36	0.861	0.713	0.939		sum of the two runs' counts
+SIRVs (SIRV1 to SIRV7)	first run	Autoref operating point	fixed line	210	53	61	56	54	54	56	0.964	0.879	0.990	53	210	0.252	0.198	0.315		record
+SIRVs (SIRV1 to SIRV7)	second run (top-up)	Autoref operating point	fixed line	325	53	61	56	54	54	56	0.964	0.879	0.990	53	325	0.163	0.127	0.207		record
+SIRVs (SIRV1 to SIRV7)	both runs summed	Autoref operating point	fixed line	535	106	61	112	108	108	112	0.964	0.912	0.986	106	535	0.198	0.167	0.234		sum of the two runs' counts
+SIRVs (SIRV1 to SIRV7)	first run	IsoQuant 3.6.2	fixed line	47	39	61	56	40	40	56	0.714	0.585	0.816	39	47	0.830	0.699	0.911		record
+SIRVs (SIRV1 to SIRV7)	second run (top-up)	IsoQuant 3.6.2	fixed line	44	38	61	56	39	39	56	0.696	0.567	0.801	38	44	0.864	0.733	0.936		record
+SIRVs (SIRV1 to SIRV7)	both runs summed	IsoQuant 3.6.2	fixed line	91	77	61	112	79	79	112	0.705	0.615	0.782	77	91	0.846	0.758	0.906		sum of the two runs' counts
+SIRVs (SIRV1 to SIRV7)	first run	IsoQuant 3.6.2	authors' parameters	47	39	61	56	40	40	56	0.714	0.585	0.816	39	47	0.830	0.699	0.911		record
+SIRVs (SIRV1 to SIRV7)	second run (top-up)	IsoQuant 3.6.2	authors' parameters	44	38	61	56	39	39	56	0.696	0.567	0.801	38	44	0.864	0.733	0.936		record
+SIRVs (SIRV1 to SIRV7)	both runs summed	IsoQuant 3.6.2	authors' parameters	91	77	61	112	79	79	112	0.705	0.615	0.782	77	91	0.846	0.758	0.906		sum of the two runs' counts
+SIRVs (SIRV1 to SIRV7)	first run	StringTie2 2.2.3	fixed line (its authors' parameters the same)	49	29	61	56	30	30	56	0.536	0.407	0.660	29	49	0.592	0.452	0.718		record
+SIRVs (SIRV1 to SIRV7)	second run (top-up)	StringTie2 2.2.3	fixed line (its authors' parameters the same)	55	23	61	56	24	24	56	0.429	0.308	0.559	23	55	0.418	0.297	0.550		record
+SIRVs (SIRV1 to SIRV7)	both runs summed	StringTie2 2.2.3	fixed line (its authors' parameters the same)	104	52	61	112	54	54	112	0.482	0.392	0.574	52	104	0.500	0.406	0.594		sum of the two runs' counts
+SIRVs (SIRV1 to SIRV7)	first run	FLAIR 2.0.0	fixed line	0	0	61	56	0	0	56	0.000	0.000	0.064	0	0				no multi-exon model	record
+SIRVs (SIRV1 to SIRV7)	second run (top-up)	FLAIR 2.0.0	fixed line	0	0	61	56	0	0	56	0.000	0.000	0.064	0	0				no multi-exon model	record
+SIRVs (SIRV1 to SIRV7)	both runs summed	FLAIR 2.0.0	fixed line	0	0	61	112	0	0	112	0.000	0.000	0.033	0	0				no multi-exon model	sum of the two runs' counts
+SIRVs (SIRV1 to SIRV7)	first run	FLAIR 2.0.0	authors' parameters	0	0	61	56	0	0	56	0.000	0.000	0.064	0	0				no multi-exon model	record
+SIRVs (SIRV1 to SIRV7)	second run (top-up)	FLAIR 2.0.0	authors' parameters	0	0	61	56	0	0	56	0.000	0.000	0.064	0	0				no multi-exon model	record
+SIRVs (SIRV1 to SIRV7)	both runs summed	FLAIR 2.0.0	authors' parameters	0	0	61	112	0	0	112	0.000	0.000	0.033	0	0				no multi-exon model	sum of the two runs' counts
+SIRVs (SIRV1 to SIRV7)	first run	Bambu 3.12.1	fixed line	7	7	61	56	7	7	56	0.125	0.062	0.236	7	7	1.000	0.646	1.000		record
+SIRVs (SIRV1 to SIRV7)	second run (top-up)	Bambu 3.12.1	fixed line	16	16	61	56	16	16	56	0.286	0.184	0.415	16	16	1.000	0.806	1.000		record
+SIRVs (SIRV1 to SIRV7)	both runs summed	Bambu 3.12.1	fixed line	23	23	61	112	23	23	112	0.205	0.141	0.289	23	23	1.000	0.857	1.000		sum of the two runs' counts
+SIRVs (SIRV1 to SIRV7)	first run	Bambu 3.12.1	authors' parameters	22	18	61	56	18	18	56	0.321	0.214	0.452	18	22	0.818	0.615	0.927		record
+SIRVs (SIRV1 to SIRV7)	second run (top-up)	Bambu 3.12.1	authors' parameters	38	33	61	56	34	34	56	0.607	0.476	0.724	33	38	0.868	0.727	0.942		record
+SIRVs (SIRV1 to SIRV7)	both runs summed	Bambu 3.12.1	authors' parameters	60	51	61	112	52	52	112	0.464	0.375	0.556	51	60	0.850	0.739	0.919		sum of the two runs' counts
+both families summed	first run	Autoref operating point	fixed line	247	64	213	67	65	65	67	0.970	0.898	0.992	64	247	0.259	0.208	0.317		sum of the two families' counts
+both families summed	first run	IsoQuant 3.6.2	fixed line	55	46	213	67	47	47	67	0.701	0.583	0.798	46	55	0.836	0.717	0.911		sum of the two families' counts
+both families summed	first run	IsoQuant 3.6.2	authors' parameters	55	46	213	67	47	47	67	0.701	0.583	0.798	46	55	0.836	0.717	0.911		sum of the two families' counts
+both families summed	first run	StringTie2 2.2.3	fixed line (its authors' parameters the same)	62	38	213	67	38	38	67	0.567	0.448	0.679	38	62	0.613	0.488	0.724		sum of the two families' counts
+both families summed	first run	FLAIR 2.0.0	fixed line	0	0	213	67	0	0	67	0.000	0.000	0.054	0	0				no multi-exon model	sum of the two families' counts
+both families summed	first run	FLAIR 2.0.0	authors' parameters	0	0	213	67	0	0	67	0.000	0.000	0.054	0	0				no multi-exon model	sum of the two families' counts
+both families summed	first run	Bambu 3.12.1	fixed line	7	7	213	67	7	7	67	0.104	0.052	0.200	7	7	1.000	0.646	1.000		sum of the two families' counts
+both families summed	first run	Bambu 3.12.1	authors' parameters	24	20	213	67	20	20	67	0.299	0.202	0.417	20	24	0.833	0.641	0.933		sum of the two families' counts
+both families summed	second run (top-up)	Autoref operating point	fixed line	709	121	213	125	122	122	125	0.976	0.932	0.992	121	709	0.171	0.145	0.200		sum of the two families' counts
+both families summed	second run (top-up)	IsoQuant 3.6.2	fixed line	114	98	213	125	98	98	125	0.784	0.704	0.847	98	114	0.860	0.784	0.912		sum of the two families' counts
+both families summed	second run (top-up)	IsoQuant 3.6.2	authors' parameters	114	98	213	125	98	98	125	0.784	0.704	0.847	98	114	0.860	0.784	0.912		sum of the two families' counts
+both families summed	second run (top-up)	StringTie2 2.2.3	fixed line (its authors' parameters the same)	140	90	213	125	88	88	125	0.704	0.619	0.777	90	140	0.643	0.561	0.717		sum of the two families' counts
+both families summed	second run (top-up)	FLAIR 2.0.0	fixed line	0	0	213	125	0	0	125	0.000	0.000	0.030	0	0				no multi-exon model	sum of the two families' counts
+both families summed	second run (top-up)	FLAIR 2.0.0	authors' parameters	0	0	213	125	0	0	125	0.000	0.000	0.030	0	0				no multi-exon model	sum of the two families' counts
+both families summed	second run (top-up)	Bambu 3.12.1	fixed line	37	33	213	125	33	33	125	0.264	0.195	0.347	33	37	0.892	0.753	0.957		sum of the two families' counts
+both families summed	second run (top-up)	Bambu 3.12.1	authors' parameters	72	62	213	125	63	63	125	0.504	0.418	0.590	62	72	0.861	0.763	0.923		sum of the two families' counts
+both families summed	both runs summed	Autoref operating point	fixed line	956	185	213	192	187	187	192	0.974	0.940	0.989	185	956	0.194	0.170	0.220		sum of the two families' counts
+both families summed	both runs summed	IsoQuant 3.6.2	fixed line	169	144	213	192	145	145	192	0.755	0.690	0.811	144	169	0.852	0.791	0.898		sum of the two families' counts
+both families summed	both runs summed	IsoQuant 3.6.2	authors' parameters	169	144	213	192	145	145	192	0.755	0.690	0.811	144	169	0.852	0.791	0.898		sum of the two families' counts
+both families summed	both runs summed	StringTie2 2.2.3	fixed line (its authors' parameters the same)	202	128	213	192	126	126	192	0.656	0.587	0.720	128	202	0.634	0.565	0.697		sum of the two families' counts
+both families summed	both runs summed	FLAIR 2.0.0	fixed line	0	0	213	192	0	0	192	0.000	0.000	0.020	0	0				no multi-exon model	sum of the two families' counts
+both families summed	both runs summed	FLAIR 2.0.0	authors' parameters	0	0	213	192	0	0	192	0.000	0.000	0.020	0	0				no multi-exon model	sum of the two families' counts
+both families summed	both runs summed	Bambu 3.12.1	fixed line	44	40	213	192	40	40	192	0.208	0.157	0.271	40	44	0.909	0.788	0.964		sum of the two families' counts
+both families summed	both runs summed	Bambu 3.12.1	authors' parameters	96	82	213	192	83	83	192	0.432	0.364	0.503	82	96	0.854	0.770	0.911		sum of the two families' counts

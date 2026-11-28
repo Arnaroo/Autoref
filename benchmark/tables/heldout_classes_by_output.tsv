@@ -1,0 +1,639 @@
+collection	class_code	class_name	class_family	kind	n_planted	rule	rule_of_claim	output	cell_status	cell_note	hits	n	percent_in_record	proportion	ci95_low	ci95_high
+held-out	nsv_us	exon skipping	MINTIE class	real	100	gene level	feature	Autoref operating point	scored		82	100	82	0.820	0.733	0.883
+held-out	nsv_us	exon skipping	MINTIE class	real	100	gene level	feature	Autoref unfiltered set	scored		91	100	91	0.910	0.838	0.952
+held-out	nsv_us	exon skipping	MINTIE class	real	100	gene level	feature	Autoref full discovery set	scored		91	100	91	0.910	0.838	0.952
+held-out	nsv_us	exon skipping	MINTIE class	real	100	gene level	feature	StringTie2 2.2.3	scored		80	100	80	0.800	0.711	0.867
+held-out	nsv_us	exon skipping	MINTIE class	real	100	gene level	feature	FLAIR 2.0.0	scored		88	100	88	0.880	0.802	0.930
+held-out	nsv_us	exon skipping	MINTIE class	real	100	gene level	feature	IsoQuant 3.6.2	scored		38	100	38	0.380	0.291	0.478
+held-out	nsv_us	exon skipping	MINTIE class	real	100	gene level	feature	Bambu 3.12.1	scored		47	100	47	0.470	0.375	0.567
+held-out	nsv_us	exon skipping	MINTIE class	real	100	gene level	feature	LINDTIE 0.2.2 design B	scored		25	100	25	0.250	0.175	0.343
+held-out	nsv_us	exon skipping	MINTIE class	real	100	gene level	feature	LINDTIE 0.2.2 single-sample	scored		2	100	2	0.020	0.006	0.070
+held-out	nsv_us	exon skipping	MINTIE class	real	100	gene level	feature	Autoref junction calls	scored		0	100	0	0.000	0.000	0.037
+held-out	nsv_us	exon skipping	MINTIE class	real	100	feature	feature	Autoref operating point	scored		82	100	82	0.820	0.733	0.883
+held-out	nsv_us	exon skipping	MINTIE class	real	100	feature	feature	Autoref unfiltered set	scored		82	100	82	0.820	0.733	0.883
+held-out	nsv_us	exon skipping	MINTIE class	real	100	feature	feature	Autoref full discovery set	scored		82	100	82	0.820	0.733	0.883
+held-out	nsv_us	exon skipping	MINTIE class	real	100	feature	feature	StringTie2 2.2.3	scored		79	100	79	0.790	0.700	0.858
+held-out	nsv_us	exon skipping	MINTIE class	real	100	feature	feature	FLAIR 2.0.0	scored		87	100	87	0.870	0.790	0.922
+held-out	nsv_us	exon skipping	MINTIE class	real	100	feature	feature	IsoQuant 3.6.2	scored		37	100	37	0.370	0.282	0.468
+held-out	nsv_us	exon skipping	MINTIE class	real	100	feature	feature	Bambu 3.12.1	scored		47	100	47	0.470	0.375	0.567
+held-out	nsv_us	exon skipping	MINTIE class	real	100	feature	feature	LINDTIE 0.2.2 design B	scored	breakpoint rule	25	100	25	0.250	0.175	0.343
+held-out	nsv_us	exon skipping	MINTIE class	real	100	feature	feature	LINDTIE 0.2.2 single-sample	scored	breakpoint rule	0	100	0	0.000	0.000	0.037
+held-out	nsv_us	exon skipping	MINTIE class	real	100	feature	feature	Autoref junction calls	scored		0	100	0	0.000	0.000	0.037
+held-out	nsv_te	truncated exons	MINTIE class	real	100	gene level	feature	Autoref operating point	scored		76	100	76	0.760	0.668	0.833
+held-out	nsv_te	truncated exons	MINTIE class	real	100	gene level	feature	Autoref unfiltered set	scored		88	100	88	0.880	0.802	0.930
+held-out	nsv_te	truncated exons	MINTIE class	real	100	gene level	feature	Autoref full discovery set	scored		88	100	88	0.880	0.802	0.930
+held-out	nsv_te	truncated exons	MINTIE class	real	100	gene level	feature	StringTie2 2.2.3	scored		73	100	73	0.730	0.636	0.807
+held-out	nsv_te	truncated exons	MINTIE class	real	100	gene level	feature	FLAIR 2.0.0	scored		8	100	8	0.080	0.041	0.150
+held-out	nsv_te	truncated exons	MINTIE class	real	100	gene level	feature	IsoQuant 3.6.2	scored		45	100	45	0.450	0.356	0.548
+held-out	nsv_te	truncated exons	MINTIE class	real	100	gene level	feature	Bambu 3.12.1	scored		38	100	38	0.380	0.291	0.478
+held-out	nsv_te	truncated exons	MINTIE class	real	100	gene level	feature	LINDTIE 0.2.2 design B	scored		23	100	23	0.230	0.158	0.322
+held-out	nsv_te	truncated exons	MINTIE class	real	100	gene level	feature	LINDTIE 0.2.2 single-sample	scored		2	100	2	0.020	0.006	0.070
+held-out	nsv_te	truncated exons	MINTIE class	real	100	gene level	feature	Autoref junction calls	scored		0	100	0	0.000	0.000	0.037
+held-out	nsv_te	truncated exons	MINTIE class	real	100	feature	feature	Autoref operating point	scored		47	100	47	0.470	0.375	0.567
+held-out	nsv_te	truncated exons	MINTIE class	real	100	feature	feature	Autoref unfiltered set	scored		47	100	47	0.470	0.375	0.567
+held-out	nsv_te	truncated exons	MINTIE class	real	100	feature	feature	Autoref full discovery set	scored		47	100	47	0.470	0.375	0.567
+held-out	nsv_te	truncated exons	MINTIE class	real	100	feature	feature	StringTie2 2.2.3	scored		37	100	37	0.370	0.282	0.468
+held-out	nsv_te	truncated exons	MINTIE class	real	100	feature	feature	FLAIR 2.0.0	scored		0	100	0	0.000	0.000	0.037
+held-out	nsv_te	truncated exons	MINTIE class	real	100	feature	feature	IsoQuant 3.6.2	scored		28	100	28	0.280	0.201	0.375
+held-out	nsv_te	truncated exons	MINTIE class	real	100	feature	feature	Bambu 3.12.1	scored		23	100	23	0.230	0.158	0.322
+held-out	nsv_te	truncated exons	MINTIE class	real	100	feature	feature	LINDTIE 0.2.2 design B	scored	breakpoint rule	15	100	15	0.150	0.093	0.233
+held-out	nsv_te	truncated exons	MINTIE class	real	100	feature	feature	LINDTIE 0.2.2 single-sample	scored	breakpoint rule	1	100	1	0.010	0.002	0.054
+held-out	nsv_te	truncated exons	MINTIE class	real	100	feature	feature	Autoref junction calls	scored		0	100	0	0.000	0.000	0.037
+held-out	nsv_ne	novel exon	MINTIE class	real	100	gene level	feature	Autoref operating point	scored		96	100	96	0.960	0.902	0.984
+held-out	nsv_ne	novel exon	MINTIE class	real	100	gene level	feature	Autoref unfiltered set	scored		97	100	97	0.970	0.915	0.990
+held-out	nsv_ne	novel exon	MINTIE class	real	100	gene level	feature	Autoref full discovery set	scored		97	100	97	0.970	0.915	0.990
+held-out	nsv_ne	novel exon	MINTIE class	real	100	gene level	feature	StringTie2 2.2.3	scored		91	100	91	0.910	0.838	0.952
+held-out	nsv_ne	novel exon	MINTIE class	real	100	gene level	feature	FLAIR 2.0.0	scored		6	100	6	0.060	0.028	0.125
+held-out	nsv_ne	novel exon	MINTIE class	real	100	gene level	feature	IsoQuant 3.6.2	scored		64	100	64	0.640	0.542	0.727
+held-out	nsv_ne	novel exon	MINTIE class	real	100	gene level	feature	Bambu 3.12.1	scored		47	100	47	0.470	0.375	0.567
+held-out	nsv_ne	novel exon	MINTIE class	real	100	gene level	feature	LINDTIE 0.2.2 design B	scored		34	100	34	0.340	0.255	0.437
+held-out	nsv_ne	novel exon	MINTIE class	real	100	gene level	feature	LINDTIE 0.2.2 single-sample	scored		2	100	2	0.020	0.006	0.070
+held-out	nsv_ne	novel exon	MINTIE class	real	100	gene level	feature	Autoref junction calls	scored		0	100	0	0.000	0.000	0.037
+held-out	nsv_ne	novel exon	MINTIE class	real	100	feature	feature	Autoref operating point	scored		96	100	96	0.960	0.902	0.984
+held-out	nsv_ne	novel exon	MINTIE class	real	100	feature	feature	Autoref unfiltered set	scored		96	100	96	0.960	0.902	0.984
+held-out	nsv_ne	novel exon	MINTIE class	real	100	feature	feature	Autoref full discovery set	scored		96	100	96	0.960	0.902	0.984
+held-out	nsv_ne	novel exon	MINTIE class	real	100	feature	feature	StringTie2 2.2.3	scored		91	100	91	0.910	0.838	0.952
+held-out	nsv_ne	novel exon	MINTIE class	real	100	feature	feature	FLAIR 2.0.0	scored		0	100	0	0.000	0.000	0.037
+held-out	nsv_ne	novel exon	MINTIE class	real	100	feature	feature	IsoQuant 3.6.2	scored		64	100	64	0.640	0.542	0.727
+held-out	nsv_ne	novel exon	MINTIE class	real	100	feature	feature	Bambu 3.12.1	scored		45	100	45	0.450	0.356	0.548
+held-out	nsv_ne	novel exon	MINTIE class	real	100	feature	feature	LINDTIE 0.2.2 design B	scored	breakpoint rule	31	100	31	0.310	0.228	0.406
+held-out	nsv_ne	novel exon	MINTIE class	real	100	feature	feature	LINDTIE 0.2.2 single-sample	scored	breakpoint rule	1	100	1	0.010	0.002	0.054
+held-out	nsv_ne	novel exon	MINTIE class	real	100	feature	feature	Autoref junction calls	scored		0	100	0	0.000	0.000	0.037
+held-out	nsv_ee	extended exon	MINTIE class	real	100	gene level	feature	Autoref operating point	scored		91	100	91	0.910	0.838	0.952
+held-out	nsv_ee	extended exon	MINTIE class	real	100	gene level	feature	Autoref unfiltered set	scored		94	100	94	0.940	0.875	0.972
+held-out	nsv_ee	extended exon	MINTIE class	real	100	gene level	feature	Autoref full discovery set	scored		94	100	94	0.940	0.875	0.972
+held-out	nsv_ee	extended exon	MINTIE class	real	100	gene level	feature	StringTie2 2.2.3	scored		85	100	85	0.850	0.767	0.907
+held-out	nsv_ee	extended exon	MINTIE class	real	100	gene level	feature	FLAIR 2.0.0	scored		3	100	3	0.030	0.010	0.085
+held-out	nsv_ee	extended exon	MINTIE class	real	100	gene level	feature	IsoQuant 3.6.2	scored		56	100	56	0.560	0.462	0.653
+held-out	nsv_ee	extended exon	MINTIE class	real	100	gene level	feature	Bambu 3.12.1	scored		45	100	45	0.450	0.356	0.548
+held-out	nsv_ee	extended exon	MINTIE class	real	100	gene level	feature	LINDTIE 0.2.2 design B	scored		30	100	30	0.300	0.219	0.396
+held-out	nsv_ee	extended exon	MINTIE class	real	100	gene level	feature	LINDTIE 0.2.2 single-sample	scored		0	100	0	0.000	0.000	0.037
+held-out	nsv_ee	extended exon	MINTIE class	real	100	gene level	feature	Autoref junction calls	scored		0	100	0	0.000	0.000	0.037
+held-out	nsv_ee	extended exon	MINTIE class	real	100	feature	feature	Autoref operating point	scored		91	100	91	0.910	0.838	0.952
+held-out	nsv_ee	extended exon	MINTIE class	real	100	feature	feature	Autoref unfiltered set	scored		91	100	91	0.910	0.838	0.952
+held-out	nsv_ee	extended exon	MINTIE class	real	100	feature	feature	Autoref full discovery set	scored		91	100	91	0.910	0.838	0.952
+held-out	nsv_ee	extended exon	MINTIE class	real	100	feature	feature	StringTie2 2.2.3	scored		84	100	84	0.840	0.756	0.899
+held-out	nsv_ee	extended exon	MINTIE class	real	100	feature	feature	FLAIR 2.0.0	scored		1	100	1	0.010	0.002	0.054
+held-out	nsv_ee	extended exon	MINTIE class	real	100	feature	feature	IsoQuant 3.6.2	scored		56	100	56	0.560	0.462	0.653
+held-out	nsv_ee	extended exon	MINTIE class	real	100	feature	feature	Bambu 3.12.1	scored		45	100	45	0.450	0.356	0.548
+held-out	nsv_ee	extended exon	MINTIE class	real	100	feature	feature	LINDTIE 0.2.2 design B	scored	breakpoint rule	28	100	28	0.280	0.201	0.375
+held-out	nsv_ee	extended exon	MINTIE class	real	100	feature	feature	LINDTIE 0.2.2 single-sample	scored	breakpoint rule	0	100	0	0.000	0.000	0.037
+held-out	nsv_ee	extended exon	MINTIE class	real	100	feature	feature	Autoref junction calls	scored		0	100	0	0.000	0.000	0.037
+held-out	nsv_ri	retained intron	MINTIE class	real	100	gene level	feature	Autoref operating point	scored		91	100	91	0.910	0.838	0.952
+held-out	nsv_ri	retained intron	MINTIE class	real	100	gene level	feature	Autoref unfiltered set	scored		98	100	98	0.980	0.930	0.994
+held-out	nsv_ri	retained intron	MINTIE class	real	100	gene level	feature	Autoref full discovery set	scored		98	100	98	0.980	0.930	0.994
+held-out	nsv_ri	retained intron	MINTIE class	real	100	gene level	feature	StringTie2 2.2.3	scored		90	100	90	0.900	0.826	0.945
+held-out	nsv_ri	retained intron	MINTIE class	real	100	gene level	feature	FLAIR 2.0.0	scored		55	100	55	0.550	0.452	0.644
+held-out	nsv_ri	retained intron	MINTIE class	real	100	gene level	feature	IsoQuant 3.6.2	scored		46	100	46	0.460	0.366	0.557
+held-out	nsv_ri	retained intron	MINTIE class	real	100	gene level	feature	Bambu 3.12.1	scored		18	100	18	0.180	0.117	0.267
+held-out	nsv_ri	retained intron	MINTIE class	real	100	gene level	feature	LINDTIE 0.2.2 design B	scored		39	100	39	0.390	0.300	0.488
+held-out	nsv_ri	retained intron	MINTIE class	real	100	gene level	feature	LINDTIE 0.2.2 single-sample	scored		5	100	5	0.050	0.022	0.112
+held-out	nsv_ri	retained intron	MINTIE class	real	100	gene level	feature	Autoref junction calls	scored		1	100	1	0.010	0.002	0.054
+held-out	nsv_ri	retained intron	MINTIE class	real	100	feature	feature	Autoref operating point	scored		89	100	89	0.890	0.814	0.937
+held-out	nsv_ri	retained intron	MINTIE class	real	100	feature	feature	Autoref unfiltered set	scored		89	100	89	0.890	0.814	0.937
+held-out	nsv_ri	retained intron	MINTIE class	real	100	feature	feature	Autoref full discovery set	scored		89	100	89	0.890	0.814	0.937
+held-out	nsv_ri	retained intron	MINTIE class	real	100	feature	feature	StringTie2 2.2.3	scored		84	100	84	0.840	0.756	0.899
+held-out	nsv_ri	retained intron	MINTIE class	real	100	feature	feature	FLAIR 2.0.0	scored		49	100	49	0.490	0.394	0.587
+held-out	nsv_ri	retained intron	MINTIE class	real	100	feature	feature	IsoQuant 3.6.2	scored		46	100	46	0.460	0.366	0.557
+held-out	nsv_ri	retained intron	MINTIE class	real	100	feature	feature	Bambu 3.12.1	scored		17	100	17	0.170	0.109	0.255
+held-out	nsv_ri	retained intron	MINTIE class	real	100	feature	feature	LINDTIE 0.2.2 design B	scored	breakpoint rule	35	100	35	0.350	0.264	0.447
+held-out	nsv_ri	retained intron	MINTIE class	real	100	feature	feature	LINDTIE 0.2.2 single-sample	scored	breakpoint rule	4	100	4	0.040	0.016	0.098
+held-out	nsv_ri	retained intron	MINTIE class	real	100	feature	feature	Autoref junction calls	scored		0	100	0	0.000	0.000	0.037
+held-out	tsv_del	deletion	MINTIE class	real	100	gene level	feature	Autoref operating point	scored		39	100	39	0.390	0.300	0.488
+held-out	tsv_del	deletion	MINTIE class	real	100	gene level	feature	Autoref unfiltered set	scored		76	100	76	0.760	0.668	0.833
+held-out	tsv_del	deletion	MINTIE class	real	100	gene level	feature	Autoref full discovery set	scored		76	100	76	0.760	0.668	0.833
+held-out	tsv_del	deletion	MINTIE class	real	100	gene level	feature	StringTie2 2.2.3	scored		29	100	29	0.290	0.210	0.385
+held-out	tsv_del	deletion	MINTIE class	real	100	gene level	feature	FLAIR 2.0.0	scored		12	100	12	0.120	0.070	0.198
+held-out	tsv_del	deletion	MINTIE class	real	100	gene level	feature	IsoQuant 3.6.2	scored		16	100	16	0.160	0.101	0.244
+held-out	tsv_del	deletion	MINTIE class	real	100	gene level	feature	Bambu 3.12.1	scored		14	100	14	0.140	0.085	0.221
+held-out	tsv_del	deletion	MINTIE class	real	100	gene level	feature	LINDTIE 0.2.2 design B	scored		14	100	14	0.140	0.085	0.221
+held-out	tsv_del	deletion	MINTIE class	real	100	gene level	feature	LINDTIE 0.2.2 single-sample	scored		3	100	3	0.030	0.010	0.085
+held-out	tsv_del	deletion	MINTIE class	real	100	gene level	feature	Autoref junction calls	scored		0	100	0	0.000	0.000	0.037
+held-out	tsv_del	deletion	MINTIE class	real	100	feature	feature	Autoref operating point	scored		11	100	11	0.110	0.063	0.186
+held-out	tsv_del	deletion	MINTIE class	real	100	feature	feature	Autoref unfiltered set	scored		11	100	11	0.110	0.063	0.186
+held-out	tsv_del	deletion	MINTIE class	real	100	feature	feature	Autoref full discovery set	scored		11	100	11	0.110	0.063	0.186
+held-out	tsv_del	deletion	MINTIE class	real	100	feature	feature	StringTie2 2.2.3	scored		8	100	8	0.080	0.041	0.150
+held-out	tsv_del	deletion	MINTIE class	real	100	feature	feature	FLAIR 2.0.0	scored		0	100	0	0.000	0.000	0.037
+held-out	tsv_del	deletion	MINTIE class	real	100	feature	feature	IsoQuant 3.6.2	scored		0	100	0	0.000	0.000	0.037
+held-out	tsv_del	deletion	MINTIE class	real	100	feature	feature	Bambu 3.12.1	scored		5	100	5	0.050	0.022	0.112
+held-out	tsv_del	deletion	MINTIE class	real	100	feature	feature	LINDTIE 0.2.2 design B	scored	breakpoint rule	10	100	10	0.100	0.055	0.174
+held-out	tsv_del	deletion	MINTIE class	real	100	feature	feature	LINDTIE 0.2.2 single-sample	scored	breakpoint rule	2	100	2	0.020	0.006	0.070
+held-out	tsv_del	deletion	MINTIE class	real	100	feature	feature	Autoref junction calls	scored		0	100	0	0.000	0.000	0.037
+held-out	tsv_ins	insertion	MINTIE class	real	100	gene level	gene level	Autoref operating point	scored		12	100	12	0.120	0.070	0.198
+held-out	tsv_ins	insertion	MINTIE class	real	100	gene level	gene level	Autoref unfiltered set	scored		69	100	69	0.690	0.594	0.772
+held-out	tsv_ins	insertion	MINTIE class	real	100	gene level	gene level	Autoref full discovery set	scored		69	100	69	0.690	0.594	0.772
+held-out	tsv_ins	insertion	MINTIE class	real	100	gene level	gene level	StringTie2 2.2.3	scored		7	100	7	0.070	0.034	0.137
+held-out	tsv_ins	insertion	MINTIE class	real	100	gene level	gene level	FLAIR 2.0.0	scored		8	100	8	0.080	0.041	0.150
+held-out	tsv_ins	insertion	MINTIE class	real	100	gene level	gene level	IsoQuant 3.6.2	scored		3	100	3	0.030	0.010	0.085
+held-out	tsv_ins	insertion	MINTIE class	real	100	gene level	gene level	Bambu 3.12.1	scored		1	100	1	0.010	0.002	0.054
+held-out	tsv_ins	insertion	MINTIE class	real	100	gene level	gene level	LINDTIE 0.2.2 design B	scored		11	100	11	0.110	0.063	0.186
+held-out	tsv_ins	insertion	MINTIE class	real	100	gene level	gene level	LINDTIE 0.2.2 single-sample	scored		1	100	1	0.010	0.002	0.054
+held-out	tsv_ins	insertion	MINTIE class	real	100	gene level	gene level	Autoref junction calls	scored		0	100	0	0.000	0.000	0.037
+held-out	tsv_ins	insertion	MINTIE class	real	100	feature	gene level	Autoref operating point	not applicable							
+held-out	tsv_ins	insertion	MINTIE class	real	100	feature	gene level	Autoref unfiltered set	not applicable							
+held-out	tsv_ins	insertion	MINTIE class	real	100	feature	gene level	Autoref full discovery set	not applicable							
+held-out	tsv_ins	insertion	MINTIE class	real	100	feature	gene level	StringTie2 2.2.3	not applicable							
+held-out	tsv_ins	insertion	MINTIE class	real	100	feature	gene level	FLAIR 2.0.0	not applicable							
+held-out	tsv_ins	insertion	MINTIE class	real	100	feature	gene level	IsoQuant 3.6.2	not applicable							
+held-out	tsv_ins	insertion	MINTIE class	real	100	feature	gene level	Bambu 3.12.1	not applicable							
+held-out	tsv_ins	insertion	MINTIE class	real	100	feature	gene level	LINDTIE 0.2.2 design B	scored	breakpoint rule	10	100	10	0.100	0.055	0.174
+held-out	tsv_ins	insertion	MINTIE class	real	100	feature	gene level	LINDTIE 0.2.2 single-sample	scored	breakpoint rule	1	100	1	0.010	0.002	0.054
+held-out	tsv_ins	insertion	MINTIE class	real	100	feature	gene level	Autoref junction calls	scored		0	100	0	0.000	0.000	0.037
+held-out	tsv_itd	internal tandem duplication	MINTIE class	real	100	gene level	gene level	Autoref operating point	scored		12	100	12	0.120	0.070	0.198
+held-out	tsv_itd	internal tandem duplication	MINTIE class	real	100	gene level	gene level	Autoref unfiltered set	scored		62	100	62	0.620	0.522	0.709
+held-out	tsv_itd	internal tandem duplication	MINTIE class	real	100	gene level	gene level	Autoref full discovery set	scored		62	100	62	0.620	0.522	0.709
+held-out	tsv_itd	internal tandem duplication	MINTIE class	real	100	gene level	gene level	StringTie2 2.2.3	scored		7	100	7	0.070	0.034	0.137
+held-out	tsv_itd	internal tandem duplication	MINTIE class	real	100	gene level	gene level	FLAIR 2.0.0	scored		5	100	5	0.050	0.022	0.112
+held-out	tsv_itd	internal tandem duplication	MINTIE class	real	100	gene level	gene level	IsoQuant 3.6.2	scored		4	100	4	0.040	0.016	0.098
+held-out	tsv_itd	internal tandem duplication	MINTIE class	real	100	gene level	gene level	Bambu 3.12.1	scored		4	100	4	0.040	0.016	0.098
+held-out	tsv_itd	internal tandem duplication	MINTIE class	real	100	gene level	gene level	LINDTIE 0.2.2 design B	scored		8	100	8	0.080	0.041	0.150
+held-out	tsv_itd	internal tandem duplication	MINTIE class	real	100	gene level	gene level	LINDTIE 0.2.2 single-sample	scored		2	100	2	0.020	0.006	0.070
+held-out	tsv_itd	internal tandem duplication	MINTIE class	real	100	gene level	gene level	Autoref junction calls	scored		0	100	0	0.000	0.000	0.037
+held-out	tsv_itd	internal tandem duplication	MINTIE class	real	100	feature	gene level	Autoref operating point	not applicable							
+held-out	tsv_itd	internal tandem duplication	MINTIE class	real	100	feature	gene level	Autoref unfiltered set	not applicable							
+held-out	tsv_itd	internal tandem duplication	MINTIE class	real	100	feature	gene level	Autoref full discovery set	not applicable							
+held-out	tsv_itd	internal tandem duplication	MINTIE class	real	100	feature	gene level	StringTie2 2.2.3	not applicable							
+held-out	tsv_itd	internal tandem duplication	MINTIE class	real	100	feature	gene level	FLAIR 2.0.0	not applicable							
+held-out	tsv_itd	internal tandem duplication	MINTIE class	real	100	feature	gene level	IsoQuant 3.6.2	not applicable							
+held-out	tsv_itd	internal tandem duplication	MINTIE class	real	100	feature	gene level	Bambu 3.12.1	not applicable							
+held-out	tsv_itd	internal tandem duplication	MINTIE class	real	100	feature	gene level	LINDTIE 0.2.2 design B	scored	breakpoint rule	0	100	0	0.000	0.000	0.037
+held-out	tsv_itd	internal tandem duplication	MINTIE class	real	100	feature	gene level	LINDTIE 0.2.2 single-sample	scored	breakpoint rule	0	100	0	0.000	0.000	0.037
+held-out	tsv_itd	internal tandem duplication	MINTIE class	real	100	feature	gene level	Autoref junction calls	scored		0	100	0	0.000	0.000	0.037
+held-out	tsv_ptd	partial tandem duplication	MINTIE class	real	100	gene level	gene level	Autoref operating point	scored		39	100	39	0.390	0.300	0.488
+held-out	tsv_ptd	partial tandem duplication	MINTIE class	real	100	gene level	gene level	Autoref unfiltered set	scored		74	100	74	0.740	0.646	0.816
+held-out	tsv_ptd	partial tandem duplication	MINTIE class	real	100	gene level	gene level	Autoref full discovery set	scored		75	100	75	0.750	0.657	0.825
+held-out	tsv_ptd	partial tandem duplication	MINTIE class	real	100	gene level	gene level	StringTie2 2.2.3	scored		31	100	31	0.310	0.228	0.406
+held-out	tsv_ptd	partial tandem duplication	MINTIE class	real	100	gene level	gene level	FLAIR 2.0.0	scored		14	100	14	0.140	0.085	0.221
+held-out	tsv_ptd	partial tandem duplication	MINTIE class	real	100	gene level	gene level	IsoQuant 3.6.2	scored		24	100	24	0.240	0.167	0.332
+held-out	tsv_ptd	partial tandem duplication	MINTIE class	real	100	gene level	gene level	Bambu 3.12.1	scored		8	100	8	0.080	0.041	0.150
+held-out	tsv_ptd	partial tandem duplication	MINTIE class	real	100	gene level	gene level	LINDTIE 0.2.2 design B	scored		12	100	12	0.120	0.070	0.198
+held-out	tsv_ptd	partial tandem duplication	MINTIE class	real	100	gene level	gene level	LINDTIE 0.2.2 single-sample	scored		1	100	1	0.010	0.002	0.054
+held-out	tsv_ptd	partial tandem duplication	MINTIE class	real	100	gene level	gene level	Autoref junction calls	scored		36	100	36	0.360	0.273	0.458
+held-out	tsv_ptd	partial tandem duplication	MINTIE class	real	100	feature	gene level	Autoref operating point	not applicable							
+held-out	tsv_ptd	partial tandem duplication	MINTIE class	real	100	feature	gene level	Autoref unfiltered set	not applicable							
+held-out	tsv_ptd	partial tandem duplication	MINTIE class	real	100	feature	gene level	Autoref full discovery set	not applicable							
+held-out	tsv_ptd	partial tandem duplication	MINTIE class	real	100	feature	gene level	StringTie2 2.2.3	not applicable							
+held-out	tsv_ptd	partial tandem duplication	MINTIE class	real	100	feature	gene level	FLAIR 2.0.0	not applicable							
+held-out	tsv_ptd	partial tandem duplication	MINTIE class	real	100	feature	gene level	IsoQuant 3.6.2	not applicable							
+held-out	tsv_ptd	partial tandem duplication	MINTIE class	real	100	feature	gene level	Bambu 3.12.1	not applicable							
+held-out	tsv_ptd	partial tandem duplication	MINTIE class	real	100	feature	gene level	LINDTIE 0.2.2 design B	scored	breakpoint rule	0	100	0	0.000	0.000	0.037
+held-out	tsv_ptd	partial tandem duplication	MINTIE class	real	100	feature	gene level	LINDTIE 0.2.2 single-sample	scored	breakpoint rule	0	100	0	0.000	0.000	0.037
+held-out	tsv_ptd	partial tandem duplication	MINTIE class	real	100	feature	gene level	Autoref junction calls	scored		33	100	33	0.330	0.246	0.427
+held-out	tsv_inv	inversion	MINTIE class	real	100	gene level	gene level	Autoref operating point	scored		69	100	69	0.690	0.594	0.772
+held-out	tsv_inv	inversion	MINTIE class	real	100	gene level	gene level	Autoref unfiltered set	scored		91	100	91	0.910	0.838	0.952
+held-out	tsv_inv	inversion	MINTIE class	real	100	gene level	gene level	Autoref full discovery set	scored		91	100	91	0.910	0.838	0.952
+held-out	tsv_inv	inversion	MINTIE class	real	100	gene level	gene level	StringTie2 2.2.3	scored		32	100	32	0.320	0.237	0.417
+held-out	tsv_inv	inversion	MINTIE class	real	100	gene level	gene level	FLAIR 2.0.0	scored		24	100	24	0.240	0.167	0.332
+held-out	tsv_inv	inversion	MINTIE class	real	100	gene level	gene level	IsoQuant 3.6.2	scored		11	100	11	0.110	0.063	0.186
+held-out	tsv_inv	inversion	MINTIE class	real	100	gene level	gene level	Bambu 3.12.1	scored		7	100	7	0.070	0.034	0.137
+held-out	tsv_inv	inversion	MINTIE class	real	100	gene level	gene level	LINDTIE 0.2.2 design B	scored		16	100	16	0.160	0.101	0.244
+held-out	tsv_inv	inversion	MINTIE class	real	100	gene level	gene level	LINDTIE 0.2.2 single-sample	scored		4	100	4	0.040	0.016	0.098
+held-out	tsv_inv	inversion	MINTIE class	real	100	gene level	gene level	Autoref junction calls	scored		58	100	58	0.580	0.482	0.672
+held-out	tsv_inv	inversion	MINTIE class	real	100	feature	gene level	Autoref operating point	not applicable							
+held-out	tsv_inv	inversion	MINTIE class	real	100	feature	gene level	Autoref unfiltered set	not applicable							
+held-out	tsv_inv	inversion	MINTIE class	real	100	feature	gene level	Autoref full discovery set	not applicable							
+held-out	tsv_inv	inversion	MINTIE class	real	100	feature	gene level	StringTie2 2.2.3	not applicable							
+held-out	tsv_inv	inversion	MINTIE class	real	100	feature	gene level	FLAIR 2.0.0	not applicable							
+held-out	tsv_inv	inversion	MINTIE class	real	100	feature	gene level	IsoQuant 3.6.2	not applicable							
+held-out	tsv_inv	inversion	MINTIE class	real	100	feature	gene level	Bambu 3.12.1	not applicable							
+held-out	tsv_inv	inversion	MINTIE class	real	100	feature	gene level	LINDTIE 0.2.2 design B	scored	breakpoint rule	5	100	5	0.050	0.022	0.112
+held-out	tsv_inv	inversion	MINTIE class	real	100	feature	gene level	LINDTIE 0.2.2 single-sample	scored	breakpoint rule	1	100	1	0.010	0.002	0.054
+held-out	tsv_inv	inversion	MINTIE class	real	100	feature	gene level	Autoref junction calls	scored		58	100	58	0.580	0.482	0.672
+held-out	fus_canonical	canonical fusion	MINTIE class	real	100	gene level	gene level	Autoref operating point	scored		4	100	4	0.040	0.016	0.098
+held-out	fus_canonical	canonical fusion	MINTIE class	real	100	gene level	gene level	Autoref unfiltered set	scored		90	100	90	0.900	0.826	0.945
+held-out	fus_canonical	canonical fusion	MINTIE class	real	100	gene level	gene level	Autoref full discovery set	scored		90	100	90	0.900	0.826	0.945
+held-out	fus_canonical	canonical fusion	MINTIE class	real	100	gene level	gene level	StringTie2 2.2.3	scored		10	100	10	0.100	0.055	0.174
+held-out	fus_canonical	canonical fusion	MINTIE class	real	100	gene level	gene level	FLAIR 2.0.0	scored		12	100	12	0.120	0.070	0.198
+held-out	fus_canonical	canonical fusion	MINTIE class	real	100	gene level	gene level	IsoQuant 3.6.2	scored		0	100	0	0.000	0.000	0.037
+held-out	fus_canonical	canonical fusion	MINTIE class	real	100	gene level	gene level	Bambu 3.12.1	scored		5	100	5	0.050	0.022	0.112
+held-out	fus_canonical	canonical fusion	MINTIE class	real	100	gene level	gene level	LINDTIE 0.2.2 design B	scored		28	100	28	0.280	0.201	0.375
+held-out	fus_canonical	canonical fusion	MINTIE class	real	100	gene level	gene level	LINDTIE 0.2.2 single-sample	scored		3	100	3	0.030	0.010	0.085
+held-out	fus_canonical	canonical fusion	MINTIE class	real	100	gene level	gene level	Autoref junction calls	scored		67	100	67	0.670	0.573	0.754
+held-out	fus_canonical	canonical fusion	MINTIE class	real	100	feature	gene level	Autoref operating point	scored		0	3	0	0.000	0.000	0.561
+held-out	fus_canonical	canonical fusion	MINTIE class	real	100	feature	gene level	Autoref unfiltered set	scored		0	3	0	0.000	0.000	0.561
+held-out	fus_canonical	canonical fusion	MINTIE class	real	100	feature	gene level	Autoref full discovery set	scored		0	3	0	0.000	0.000	0.561
+held-out	fus_canonical	canonical fusion	MINTIE class	real	100	feature	gene level	StringTie2 2.2.3	scored		0	3	0	0.000	0.000	0.561
+held-out	fus_canonical	canonical fusion	MINTIE class	real	100	feature	gene level	FLAIR 2.0.0	scored		0	3	0	0.000	0.000	0.561
+held-out	fus_canonical	canonical fusion	MINTIE class	real	100	feature	gene level	IsoQuant 3.6.2	scored		0	3	0	0.000	0.000	0.561
+held-out	fus_canonical	canonical fusion	MINTIE class	real	100	feature	gene level	Bambu 3.12.1	scored		0	3	0	0.000	0.000	0.561
+held-out	fus_canonical	canonical fusion	MINTIE class	real	100	feature	gene level	LINDTIE 0.2.2 design B	scored	breakpoint rule	22	100	22	0.220	0.150	0.311
+held-out	fus_canonical	canonical fusion	MINTIE class	real	100	feature	gene level	LINDTIE 0.2.2 single-sample	scored	breakpoint rule	3	100	3	0.030	0.010	0.085
+held-out	fus_canonical	canonical fusion	MINTIE class	real	100	feature	gene level	Autoref junction calls	scored		67	100	67	0.670	0.573	0.754
+held-out	fus_ee	fusion with an extended exon	MINTIE class	real	100	gene level	gene level	Autoref operating point	scored		7	100	7	0.070	0.034	0.137
+held-out	fus_ee	fusion with an extended exon	MINTIE class	real	100	gene level	gene level	Autoref unfiltered set	scored		94	100	94	0.940	0.875	0.972
+held-out	fus_ee	fusion with an extended exon	MINTIE class	real	100	gene level	gene level	Autoref full discovery set	scored		94	100	94	0.940	0.875	0.972
+held-out	fus_ee	fusion with an extended exon	MINTIE class	real	100	gene level	gene level	StringTie2 2.2.3	scored		13	100	13	0.130	0.078	0.210
+held-out	fus_ee	fusion with an extended exon	MINTIE class	real	100	gene level	gene level	FLAIR 2.0.0	scored		14	100	14	0.140	0.085	0.221
+held-out	fus_ee	fusion with an extended exon	MINTIE class	real	100	gene level	gene level	IsoQuant 3.6.2	scored		0	100	0	0.000	0.000	0.037
+held-out	fus_ee	fusion with an extended exon	MINTIE class	real	100	gene level	gene level	Bambu 3.12.1	scored		1	100	1	0.010	0.002	0.054
+held-out	fus_ee	fusion with an extended exon	MINTIE class	real	100	gene level	gene level	LINDTIE 0.2.2 design B	scored		30	100	30	0.300	0.219	0.396
+held-out	fus_ee	fusion with an extended exon	MINTIE class	real	100	gene level	gene level	LINDTIE 0.2.2 single-sample	scored		1	100	1	0.010	0.002	0.054
+held-out	fus_ee	fusion with an extended exon	MINTIE class	real	100	gene level	gene level	Autoref junction calls	scored		81	100	81	0.810	0.722	0.875
+held-out	fus_ee	fusion with an extended exon	MINTIE class	real	100	feature	gene level	Autoref operating point	scored		0	3	0	0.000	0.000	0.561
+held-out	fus_ee	fusion with an extended exon	MINTIE class	real	100	feature	gene level	Autoref unfiltered set	scored		0	3	0	0.000	0.000	0.561
+held-out	fus_ee	fusion with an extended exon	MINTIE class	real	100	feature	gene level	Autoref full discovery set	scored		0	3	0	0.000	0.000	0.561
+held-out	fus_ee	fusion with an extended exon	MINTIE class	real	100	feature	gene level	StringTie2 2.2.3	scored		0	3	0	0.000	0.000	0.561
+held-out	fus_ee	fusion with an extended exon	MINTIE class	real	100	feature	gene level	FLAIR 2.0.0	scored		0	3	0	0.000	0.000	0.561
+held-out	fus_ee	fusion with an extended exon	MINTIE class	real	100	feature	gene level	IsoQuant 3.6.2	scored		0	3	0	0.000	0.000	0.561
+held-out	fus_ee	fusion with an extended exon	MINTIE class	real	100	feature	gene level	Bambu 3.12.1	scored		0	3	0	0.000	0.000	0.561
+held-out	fus_ee	fusion with an extended exon	MINTIE class	real	100	feature	gene level	LINDTIE 0.2.2 design B	scored	breakpoint rule	23	100	23	0.230	0.158	0.322
+held-out	fus_ee	fusion with an extended exon	MINTIE class	real	100	feature	gene level	LINDTIE 0.2.2 single-sample	scored	breakpoint rule	0	100	0	0.000	0.000	0.037
+held-out	fus_ee	fusion with an extended exon	MINTIE class	real	100	feature	gene level	Autoref junction calls	scored		79	100	79	0.790	0.700	0.858
+held-out	fus_ne	fusion with a novel exon	MINTIE class	real	100	gene level	gene level	Autoref operating point	scored		83	100	83	0.830	0.745	0.891
+held-out	fus_ne	fusion with a novel exon	MINTIE class	real	100	gene level	gene level	Autoref unfiltered set	scored		97	100	97	0.970	0.915	0.990
+held-out	fus_ne	fusion with a novel exon	MINTIE class	real	100	gene level	gene level	Autoref full discovery set	scored		97	100	97	0.970	0.915	0.990
+held-out	fus_ne	fusion with a novel exon	MINTIE class	real	100	gene level	gene level	StringTie2 2.2.3	scored		79	100	79	0.790	0.700	0.858
+held-out	fus_ne	fusion with a novel exon	MINTIE class	real	100	gene level	gene level	FLAIR 2.0.0	scored		36	100	36	0.360	0.273	0.458
+held-out	fus_ne	fusion with a novel exon	MINTIE class	real	100	gene level	gene level	IsoQuant 3.6.2	scored		24	100	24	0.240	0.167	0.332
+held-out	fus_ne	fusion with a novel exon	MINTIE class	real	100	gene level	gene level	Bambu 3.12.1	scored		54	100	54	0.540	0.443	0.634
+held-out	fus_ne	fusion with a novel exon	MINTIE class	real	100	gene level	gene level	LINDTIE 0.2.2 design B	scored		33	100	33	0.330	0.246	0.427
+held-out	fus_ne	fusion with a novel exon	MINTIE class	real	100	gene level	gene level	LINDTIE 0.2.2 single-sample	scored		1	100	1	0.010	0.002	0.054
+held-out	fus_ne	fusion with a novel exon	MINTIE class	real	100	gene level	gene level	Autoref junction calls	scored		79	100	79	0.790	0.700	0.858
+held-out	fus_ne	fusion with a novel exon	MINTIE class	real	100	feature	gene level	Autoref operating point	scored		0	3	0	0.000	0.000	0.561
+held-out	fus_ne	fusion with a novel exon	MINTIE class	real	100	feature	gene level	Autoref unfiltered set	scored		0	3	0	0.000	0.000	0.561
+held-out	fus_ne	fusion with a novel exon	MINTIE class	real	100	feature	gene level	Autoref full discovery set	scored		0	3	0	0.000	0.000	0.561
+held-out	fus_ne	fusion with a novel exon	MINTIE class	real	100	feature	gene level	StringTie2 2.2.3	scored		0	3	0	0.000	0.000	0.561
+held-out	fus_ne	fusion with a novel exon	MINTIE class	real	100	feature	gene level	FLAIR 2.0.0	scored		0	3	0	0.000	0.000	0.561
+held-out	fus_ne	fusion with a novel exon	MINTIE class	real	100	feature	gene level	IsoQuant 3.6.2	scored		0	3	0	0.000	0.000	0.561
+held-out	fus_ne	fusion with a novel exon	MINTIE class	real	100	feature	gene level	Bambu 3.12.1	scored		0	3	0	0.000	0.000	0.561
+held-out	fus_ne	fusion with a novel exon	MINTIE class	real	100	feature	gene level	LINDTIE 0.2.2 design B	scored	breakpoint rule	23	100	23	0.230	0.158	0.322
+held-out	fus_ne	fusion with a novel exon	MINTIE class	real	100	feature	gene level	LINDTIE 0.2.2 single-sample	scored	breakpoint rule	0	100	0	0.000	0.000	0.037
+held-out	fus_ne	fusion with a novel exon	MINTIE class	real	100	feature	gene level	Autoref junction calls	scored		79	100	79	0.790	0.700	0.858
+held-out	fus_ins	fusion with inserted bases	MINTIE class	real	100	gene level	gene level	Autoref operating point	scored		1	100	1	0.010	0.002	0.054
+held-out	fus_ins	fusion with inserted bases	MINTIE class	real	100	gene level	gene level	Autoref unfiltered set	scored		89	100	89	0.890	0.814	0.937
+held-out	fus_ins	fusion with inserted bases	MINTIE class	real	100	gene level	gene level	Autoref full discovery set	scored		89	100	89	0.890	0.814	0.937
+held-out	fus_ins	fusion with inserted bases	MINTIE class	real	100	gene level	gene level	StringTie2 2.2.3	scored		13	100	13	0.130	0.078	0.210
+held-out	fus_ins	fusion with inserted bases	MINTIE class	real	100	gene level	gene level	FLAIR 2.0.0	scored		5	100	5	0.050	0.022	0.112
+held-out	fus_ins	fusion with inserted bases	MINTIE class	real	100	gene level	gene level	IsoQuant 3.6.2	scored		0	100	0	0.000	0.000	0.037
+held-out	fus_ins	fusion with inserted bases	MINTIE class	real	100	gene level	gene level	Bambu 3.12.1	scored		3	100	3	0.030	0.010	0.085
+held-out	fus_ins	fusion with inserted bases	MINTIE class	real	100	gene level	gene level	LINDTIE 0.2.2 design B	scored		33	100	33	0.330	0.246	0.427
+held-out	fus_ins	fusion with inserted bases	MINTIE class	real	100	gene level	gene level	LINDTIE 0.2.2 single-sample	scored		3	100	3	0.030	0.010	0.085
+held-out	fus_ins	fusion with inserted bases	MINTIE class	real	100	gene level	gene level	Autoref junction calls	scored		72	100	72	0.720	0.625	0.799
+held-out	fus_ins	fusion with inserted bases	MINTIE class	real	100	feature	gene level	Autoref operating point	not applicable							
+held-out	fus_ins	fusion with inserted bases	MINTIE class	real	100	feature	gene level	Autoref unfiltered set	not applicable							
+held-out	fus_ins	fusion with inserted bases	MINTIE class	real	100	feature	gene level	Autoref full discovery set	not applicable							
+held-out	fus_ins	fusion with inserted bases	MINTIE class	real	100	feature	gene level	StringTie2 2.2.3	not applicable							
+held-out	fus_ins	fusion with inserted bases	MINTIE class	real	100	feature	gene level	FLAIR 2.0.0	not applicable							
+held-out	fus_ins	fusion with inserted bases	MINTIE class	real	100	feature	gene level	IsoQuant 3.6.2	not applicable							
+held-out	fus_ins	fusion with inserted bases	MINTIE class	real	100	feature	gene level	Bambu 3.12.1	not applicable							
+held-out	fus_ins	fusion with inserted bases	MINTIE class	real	100	feature	gene level	LINDTIE 0.2.2 design B	scored	breakpoint rule	22	100	22	0.220	0.150	0.311
+held-out	fus_ins	fusion with inserted bases	MINTIE class	real	100	feature	gene level	LINDTIE 0.2.2 single-sample	scored	breakpoint rule	1	100	1	0.010	0.002	0.054
+held-out	fus_ins	fusion with inserted bases	MINTIE class	real	100	feature	gene level	Autoref junction calls	scored		72	100	72	0.720	0.625	0.799
+held-out	fus_unpartnered	gene fused to an intergenic block	MINTIE class	real	100	gene level	gene level	Autoref operating point	scored		57	100	57	0.570	0.472	0.663
+held-out	fus_unpartnered	gene fused to an intergenic block	MINTIE class	real	100	gene level	gene level	Autoref unfiltered set	scored		91	100	91	0.910	0.838	0.952
+held-out	fus_unpartnered	gene fused to an intergenic block	MINTIE class	real	100	gene level	gene level	Autoref full discovery set	scored		79	100	79	0.790	0.700	0.858
+held-out	fus_unpartnered	gene fused to an intergenic block	MINTIE class	real	100	gene level	gene level	StringTie2 2.2.3	scored		9	100	9	0.090	0.048	0.162
+held-out	fus_unpartnered	gene fused to an intergenic block	MINTIE class	real	100	gene level	gene level	FLAIR 2.0.0	scored		66	100	66	0.660	0.563	0.745
+held-out	fus_unpartnered	gene fused to an intergenic block	MINTIE class	real	100	gene level	gene level	IsoQuant 3.6.2	scored		1	100	1	0.010	0.002	0.054
+held-out	fus_unpartnered	gene fused to an intergenic block	MINTIE class	real	100	gene level	gene level	Bambu 3.12.1	scored		4	100	4	0.040	0.016	0.098
+held-out	fus_unpartnered	gene fused to an intergenic block	MINTIE class	real	100	gene level	gene level	LINDTIE 0.2.2 design B	scored		27	100	27	0.270	0.193	0.364
+held-out	fus_unpartnered	gene fused to an intergenic block	MINTIE class	real	100	gene level	gene level	LINDTIE 0.2.2 single-sample	scored		2	100	2	0.020	0.006	0.070
+held-out	fus_unpartnered	gene fused to an intergenic block	MINTIE class	real	100	gene level	gene level	Autoref junction calls	scored		47	100	47	0.470	0.375	0.567
+held-out	fus_unpartnered	gene fused to an intergenic block	MINTIE class	real	100	feature	gene level	Autoref operating point	scored		0	100	0	0.000	0.000	0.037
+held-out	fus_unpartnered	gene fused to an intergenic block	MINTIE class	real	100	feature	gene level	Autoref unfiltered set	scored		0	100	0	0.000	0.000	0.037
+held-out	fus_unpartnered	gene fused to an intergenic block	MINTIE class	real	100	feature	gene level	Autoref full discovery set	scored		0	100	0	0.000	0.000	0.037
+held-out	fus_unpartnered	gene fused to an intergenic block	MINTIE class	real	100	feature	gene level	StringTie2 2.2.3	scored		0	100	0	0.000	0.000	0.037
+held-out	fus_unpartnered	gene fused to an intergenic block	MINTIE class	real	100	feature	gene level	FLAIR 2.0.0	scored		0	100	0	0.000	0.000	0.037
+held-out	fus_unpartnered	gene fused to an intergenic block	MINTIE class	real	100	feature	gene level	IsoQuant 3.6.2	scored		0	100	0	0.000	0.000	0.037
+held-out	fus_unpartnered	gene fused to an intergenic block	MINTIE class	real	100	feature	gene level	Bambu 3.12.1	scored		0	100	0	0.000	0.000	0.037
+held-out	fus_unpartnered	gene fused to an intergenic block	MINTIE class	real	100	feature	gene level	LINDTIE 0.2.2 design B	scored	breakpoint rule	15	100	15	0.150	0.093	0.233
+held-out	fus_unpartnered	gene fused to an intergenic block	MINTIE class	real	100	feature	gene level	LINDTIE 0.2.2 single-sample	scored	breakpoint rule	1	100	1	0.010	0.002	0.054
+held-out	fus_unpartnered	gene fused to an intergenic block	MINTIE class	real	100	feature	gene level	Autoref junction calls	scored		47	100	47	0.470	0.375	0.567
+held-out	decoy_tsv_del	near-miss deletion	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	Autoref operating point	scored		1	40	3	0.025	0.004	0.129
+held-out	decoy_tsv_del	near-miss deletion	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	Autoref unfiltered set	scored		24	40	60	0.600	0.446	0.737
+held-out	decoy_tsv_del	near-miss deletion	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	Autoref full discovery set	scored		24	40	60	0.600	0.446	0.737
+held-out	decoy_tsv_del	near-miss deletion	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	StringTie2 2.2.3	scored		3	40	8	0.075	0.026	0.199
+held-out	decoy_tsv_del	near-miss deletion	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	FLAIR 2.0.0	scored		2	40	5	0.050	0.014	0.165
+held-out	decoy_tsv_del	near-miss deletion	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	IsoQuant 3.6.2	scored		1	40	3	0.025	0.004	0.129
+held-out	decoy_tsv_del	near-miss deletion	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	Bambu 3.12.1	scored		2	40	5	0.050	0.014	0.165
+held-out	decoy_tsv_del	near-miss deletion	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	LINDTIE 0.2.2 design B	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_tsv_del	near-miss deletion	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	LINDTIE 0.2.2 single-sample	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_tsv_del	near-miss deletion	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	Autoref junction calls	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_tsv_del	near-miss deletion	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	Autoref operating point	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_tsv_del	near-miss deletion	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	Autoref unfiltered set	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_tsv_del	near-miss deletion	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	Autoref full discovery set	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_tsv_del	near-miss deletion	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	StringTie2 2.2.3	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_tsv_del	near-miss deletion	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	FLAIR 2.0.0	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_tsv_del	near-miss deletion	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	IsoQuant 3.6.2	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_tsv_del	near-miss deletion	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	Bambu 3.12.1	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_tsv_del	near-miss deletion	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	LINDTIE 0.2.2 design B	scored	breakpoint rule	0	40	0	0.000	0.000	0.088
+held-out	decoy_tsv_del	near-miss deletion	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	LINDTIE 0.2.2 single-sample	scored	breakpoint rule	0	40	0	0.000	0.000	0.088
+held-out	decoy_tsv_del	near-miss deletion	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	Autoref junction calls	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_tsv_ins	near-miss insertion	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	Autoref operating point	scored		1	40	3	0.025	0.004	0.129
+held-out	decoy_tsv_ins	near-miss insertion	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	Autoref unfiltered set	scored		23	40	58	0.575	0.422	0.715
+held-out	decoy_tsv_ins	near-miss insertion	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	Autoref full discovery set	scored		23	40	58	0.575	0.422	0.715
+held-out	decoy_tsv_ins	near-miss insertion	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	StringTie2 2.2.3	scored		1	40	3	0.025	0.004	0.129
+held-out	decoy_tsv_ins	near-miss insertion	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	FLAIR 2.0.0	scored		2	40	5	0.050	0.014	0.165
+held-out	decoy_tsv_ins	near-miss insertion	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	IsoQuant 3.6.2	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_tsv_ins	near-miss insertion	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	Bambu 3.12.1	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_tsv_ins	near-miss insertion	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	LINDTIE 0.2.2 design B	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_tsv_ins	near-miss insertion	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	LINDTIE 0.2.2 single-sample	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_tsv_ins	near-miss insertion	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	Autoref junction calls	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_tsv_ins	near-miss insertion	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	Autoref operating point	not applicable							
+held-out	decoy_tsv_ins	near-miss insertion	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	Autoref unfiltered set	not applicable							
+held-out	decoy_tsv_ins	near-miss insertion	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	Autoref full discovery set	not applicable							
+held-out	decoy_tsv_ins	near-miss insertion	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	StringTie2 2.2.3	not applicable							
+held-out	decoy_tsv_ins	near-miss insertion	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	FLAIR 2.0.0	not applicable							
+held-out	decoy_tsv_ins	near-miss insertion	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	IsoQuant 3.6.2	not applicable							
+held-out	decoy_tsv_ins	near-miss insertion	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	Bambu 3.12.1	not applicable							
+held-out	decoy_tsv_ins	near-miss insertion	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	LINDTIE 0.2.2 design B	scored	breakpoint rule	0	40	0	0.000	0.000	0.088
+held-out	decoy_tsv_ins	near-miss insertion	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	LINDTIE 0.2.2 single-sample	scored	breakpoint rule	0	40	0	0.000	0.000	0.088
+held-out	decoy_tsv_ins	near-miss insertion	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	Autoref junction calls	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_tsv_itd	near-miss tandem duplication	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	Autoref operating point	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_tsv_itd	near-miss tandem duplication	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	Autoref unfiltered set	scored		27	40	68	0.675	0.520	0.799
+held-out	decoy_tsv_itd	near-miss tandem duplication	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	Autoref full discovery set	scored		27	40	68	0.675	0.520	0.799
+held-out	decoy_tsv_itd	near-miss tandem duplication	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	StringTie2 2.2.3	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_tsv_itd	near-miss tandem duplication	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	FLAIR 2.0.0	scored		3	40	8	0.075	0.026	0.199
+held-out	decoy_tsv_itd	near-miss tandem duplication	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	IsoQuant 3.6.2	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_tsv_itd	near-miss tandem duplication	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	Bambu 3.12.1	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_tsv_itd	near-miss tandem duplication	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	LINDTIE 0.2.2 design B	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_tsv_itd	near-miss tandem duplication	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	LINDTIE 0.2.2 single-sample	scored		2	40	5	0.050	0.014	0.165
+held-out	decoy_tsv_itd	near-miss tandem duplication	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	Autoref junction calls	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_tsv_itd	near-miss tandem duplication	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	Autoref operating point	not applicable							
+held-out	decoy_tsv_itd	near-miss tandem duplication	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	Autoref unfiltered set	not applicable							
+held-out	decoy_tsv_itd	near-miss tandem duplication	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	Autoref full discovery set	not applicable							
+held-out	decoy_tsv_itd	near-miss tandem duplication	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	StringTie2 2.2.3	not applicable							
+held-out	decoy_tsv_itd	near-miss tandem duplication	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	FLAIR 2.0.0	not applicable							
+held-out	decoy_tsv_itd	near-miss tandem duplication	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	IsoQuant 3.6.2	not applicable							
+held-out	decoy_tsv_itd	near-miss tandem duplication	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	Bambu 3.12.1	not applicable							
+held-out	decoy_tsv_itd	near-miss tandem duplication	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	LINDTIE 0.2.2 design B	scored	breakpoint rule	0	40	0	0.000	0.000	0.088
+held-out	decoy_tsv_itd	near-miss tandem duplication	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	LINDTIE 0.2.2 single-sample	scored	breakpoint rule	0	40	0	0.000	0.000	0.088
+held-out	decoy_tsv_itd	near-miss tandem duplication	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	Autoref junction calls	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_nsv_ee	near-miss extended exon	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	Autoref operating point	scored		1	40	3	0.025	0.004	0.129
+held-out	decoy_nsv_ee	near-miss extended exon	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	Autoref unfiltered set	scored		28	40	70	0.700	0.546	0.819
+held-out	decoy_nsv_ee	near-miss extended exon	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	Autoref full discovery set	scored		28	40	70	0.700	0.546	0.819
+held-out	decoy_nsv_ee	near-miss extended exon	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	StringTie2 2.2.3	scored		1	40	3	0.025	0.004	0.129
+held-out	decoy_nsv_ee	near-miss extended exon	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	FLAIR 2.0.0	scored		3	40	8	0.075	0.026	0.199
+held-out	decoy_nsv_ee	near-miss extended exon	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	IsoQuant 3.6.2	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_nsv_ee	near-miss extended exon	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	Bambu 3.12.1	scored		1	40	3	0.025	0.004	0.129
+held-out	decoy_nsv_ee	near-miss extended exon	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	LINDTIE 0.2.2 design B	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_nsv_ee	near-miss extended exon	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	LINDTIE 0.2.2 single-sample	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_nsv_ee	near-miss extended exon	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	Autoref junction calls	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_nsv_ee	near-miss extended exon	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	Autoref operating point	scored		1	40	3	0.025	0.004	0.129
+held-out	decoy_nsv_ee	near-miss extended exon	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	Autoref unfiltered set	scored		4	40	10	0.100	0.040	0.231
+held-out	decoy_nsv_ee	near-miss extended exon	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	Autoref full discovery set	scored		4	40	10	0.100	0.040	0.231
+held-out	decoy_nsv_ee	near-miss extended exon	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	StringTie2 2.2.3	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_nsv_ee	near-miss extended exon	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	FLAIR 2.0.0	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_nsv_ee	near-miss extended exon	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	IsoQuant 3.6.2	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_nsv_ee	near-miss extended exon	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	Bambu 3.12.1	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_nsv_ee	near-miss extended exon	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	LINDTIE 0.2.2 design B	scored	breakpoint rule	0	40	0	0.000	0.000	0.088
+held-out	decoy_nsv_ee	near-miss extended exon	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	LINDTIE 0.2.2 single-sample	scored	breakpoint rule	0	40	0	0.000	0.000	0.088
+held-out	decoy_nsv_ee	near-miss extended exon	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	Autoref junction calls	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_nsv_te	near-miss truncated exon	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	Autoref operating point	scored		1	40	3	0.025	0.004	0.129
+held-out	decoy_nsv_te	near-miss truncated exon	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	Autoref unfiltered set	scored		26	40	65	0.650	0.495	0.779
+held-out	decoy_nsv_te	near-miss truncated exon	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	Autoref full discovery set	scored		26	40	65	0.650	0.495	0.779
+held-out	decoy_nsv_te	near-miss truncated exon	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	StringTie2 2.2.3	scored		6	40	15	0.150	0.071	0.291
+held-out	decoy_nsv_te	near-miss truncated exon	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	FLAIR 2.0.0	scored		4	40	10	0.100	0.040	0.231
+held-out	decoy_nsv_te	near-miss truncated exon	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	IsoQuant 3.6.2	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_nsv_te	near-miss truncated exon	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	Bambu 3.12.1	scored		2	40	5	0.050	0.014	0.165
+held-out	decoy_nsv_te	near-miss truncated exon	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	LINDTIE 0.2.2 design B	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_nsv_te	near-miss truncated exon	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	LINDTIE 0.2.2 single-sample	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_nsv_te	near-miss truncated exon	MINTIE class	decoy	40	gene level	gene level, as a false-positive rate	Autoref junction calls	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_nsv_te	near-miss truncated exon	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	Autoref operating point	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_nsv_te	near-miss truncated exon	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	Autoref unfiltered set	scored		1	40	3	0.025	0.004	0.129
+held-out	decoy_nsv_te	near-miss truncated exon	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	Autoref full discovery set	scored		1	40	3	0.025	0.004	0.129
+held-out	decoy_nsv_te	near-miss truncated exon	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	StringTie2 2.2.3	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_nsv_te	near-miss truncated exon	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	FLAIR 2.0.0	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_nsv_te	near-miss truncated exon	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	IsoQuant 3.6.2	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_nsv_te	near-miss truncated exon	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	Bambu 3.12.1	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_nsv_te	near-miss truncated exon	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	LINDTIE 0.2.2 design B	scored	breakpoint rule	0	40	0	0.000	0.000	0.088
+held-out	decoy_nsv_te	near-miss truncated exon	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	LINDTIE 0.2.2 single-sample	scored	breakpoint rule	0	40	0	0.000	0.000	0.088
+held-out	decoy_nsv_te	near-miss truncated exon	MINTIE class	decoy	40	feature	gene level, as a false-positive rate	Autoref junction calls	scored		0	40	0	0.000	0.000	0.088
+held-out	antisense	antisense transcript	Autoref class	real	40	overlap	overlap	Autoref operating point	scored		32	40	80	0.800	0.652	0.895
+held-out	antisense	antisense transcript	Autoref class	real	40	overlap	overlap	Autoref unfiltered set	scored		34	40	85	0.850	0.709	0.929
+held-out	antisense	antisense transcript	Autoref class	real	40	overlap	overlap	Autoref full discovery set	scored		34	40	85	0.850	0.709	0.929
+held-out	antisense	antisense transcript	Autoref class	real	40	overlap	overlap	StringTie2 2.2.3	scored		0	40	0	0.000	0.000	0.088
+held-out	antisense	antisense transcript	Autoref class	real	40	overlap	overlap	FLAIR 2.0.0	scored		1	40	3	0.025	0.004	0.129
+held-out	antisense	antisense transcript	Autoref class	real	40	overlap	overlap	IsoQuant 3.6.2	scored		0	40	0	0.000	0.000	0.088
+held-out	antisense	antisense transcript	Autoref class	real	40	overlap	overlap	Bambu 3.12.1	scored		0	40	0	0.000	0.000	0.088
+held-out	antisense	antisense transcript	Autoref class	real	40	overlap, novel view	overlap, novel view	Autoref operating point	scored		32	40	80	0.800	0.652	0.895
+held-out	antisense	antisense transcript	Autoref class	real	40	overlap, novel view	overlap, novel view	Autoref unfiltered set	scored		34	40	85	0.850	0.709	0.929
+held-out	antisense	antisense transcript	Autoref class	real	40	overlap, novel view	overlap, novel view	Autoref full discovery set	scored		34	40	85	0.850	0.709	0.929
+held-out	antisense	antisense transcript	Autoref class	real	40	overlap, novel view	overlap, novel view	StringTie2 2.2.3	scored		0	40	0	0.000	0.000	0.088
+held-out	antisense	antisense transcript	Autoref class	real	40	overlap, novel view	overlap, novel view	FLAIR 2.0.0	scored		1	40	3	0.025	0.004	0.129
+held-out	antisense	antisense transcript	Autoref class	real	40	overlap, novel view	overlap, novel view	IsoQuant 3.6.2	scored		0	40	0	0.000	0.000	0.088
+held-out	antisense	antisense transcript	Autoref class	real	40	overlap, novel view	overlap, novel view	Bambu 3.12.1	scored		0	40	0	0.000	0.000	0.088
+held-out	circular	circle, reads not wrapping	Autoref class	real	40	overlap	overlap	Autoref operating point	scored		1	40	3	0.025	0.004	0.129
+held-out	circular	circle, reads not wrapping	Autoref class	real	40	overlap	overlap	Autoref unfiltered set	scored		10	40	25	0.250	0.142	0.402
+held-out	circular	circle, reads not wrapping	Autoref class	real	40	overlap	overlap	Autoref full discovery set	scored		10	40	25	0.250	0.142	0.402
+held-out	circular	circle, reads not wrapping	Autoref class	real	40	overlap	overlap	StringTie2 2.2.3	scored		30	40	75	0.750	0.598	0.858
+held-out	circular	circle, reads not wrapping	Autoref class	real	40	overlap	overlap	FLAIR 2.0.0	scored		36	40	90	0.900	0.769	0.960
+held-out	circular	circle, reads not wrapping	Autoref class	real	40	overlap	overlap	IsoQuant 3.6.2	scored		11	40	28	0.275	0.161	0.428
+held-out	circular	circle, reads not wrapping	Autoref class	real	40	overlap	overlap	Bambu 3.12.1	scored		0	40	0	0.000	0.000	0.088
+held-out	circular	circle, reads not wrapping	Autoref class	real	40	overlap, novel view	overlap, novel view	Autoref operating point	scored		1	40	3	0.025	0.004	0.129
+held-out	circular	circle, reads not wrapping	Autoref class	real	40	overlap, novel view	overlap, novel view	Autoref unfiltered set	scored		10	40	25	0.250	0.142	0.402
+held-out	circular	circle, reads not wrapping	Autoref class	real	40	overlap, novel view	overlap, novel view	Autoref full discovery set	scored		10	40	25	0.250	0.142	0.402
+held-out	circular	circle, reads not wrapping	Autoref class	real	40	overlap, novel view	overlap, novel view	StringTie2 2.2.3	scored		30	40	75	0.750	0.598	0.858
+held-out	circular	circle, reads not wrapping	Autoref class	real	40	overlap, novel view	overlap, novel view	FLAIR 2.0.0	scored		36	40	90	0.900	0.769	0.960
+held-out	circular	circle, reads not wrapping	Autoref class	real	40	overlap, novel view	overlap, novel view	IsoQuant 3.6.2	scored		11	40	28	0.275	0.161	0.428
+held-out	circular	circle, reads not wrapping	Autoref class	real	40	overlap, novel view	overlap, novel view	Bambu 3.12.1	scored		0	40	0	0.000	0.000	0.088
+held-out	circular_wrap	circle, reads wrapping	Autoref class	real	40	overlap	overlap	Autoref operating point	scored		0	40	0	0.000	0.000	0.088
+held-out	circular_wrap	circle, reads wrapping	Autoref class	real	40	overlap	overlap	Autoref unfiltered set	scored		23	40	58	0.575	0.422	0.715
+held-out	circular_wrap	circle, reads wrapping	Autoref class	real	40	overlap	overlap	Autoref full discovery set	scored		25	40	63	0.625	0.470	0.758
+held-out	circular_wrap	circle, reads wrapping	Autoref class	real	40	overlap	overlap	StringTie2 2.2.3	scored		36	40	90	0.900	0.769	0.960
+held-out	circular_wrap	circle, reads wrapping	Autoref class	real	40	overlap	overlap	FLAIR 2.0.0	scored		39	40	98	0.975	0.871	0.996
+held-out	circular_wrap	circle, reads wrapping	Autoref class	real	40	overlap	overlap	IsoQuant 3.6.2	scored		8	40	20	0.200	0.105	0.348
+held-out	circular_wrap	circle, reads wrapping	Autoref class	real	40	overlap	overlap	Bambu 3.12.1	scored		1	40	3	0.025	0.004	0.129
+held-out	circular_wrap	circle, reads wrapping	Autoref class	real	40	overlap, novel view	overlap, novel view	Autoref operating point	scored		0	40	0	0.000	0.000	0.088
+held-out	circular_wrap	circle, reads wrapping	Autoref class	real	40	overlap, novel view	overlap, novel view	Autoref unfiltered set	scored		23	40	58	0.575	0.422	0.715
+held-out	circular_wrap	circle, reads wrapping	Autoref class	real	40	overlap, novel view	overlap, novel view	Autoref full discovery set	scored		25	40	63	0.625	0.470	0.758
+held-out	circular_wrap	circle, reads wrapping	Autoref class	real	40	overlap, novel view	overlap, novel view	StringTie2 2.2.3	scored		36	40	90	0.900	0.769	0.960
+held-out	circular_wrap	circle, reads wrapping	Autoref class	real	40	overlap, novel view	overlap, novel view	FLAIR 2.0.0	scored		39	40	98	0.975	0.871	0.996
+held-out	circular_wrap	circle, reads wrapping	Autoref class	real	40	overlap, novel view	overlap, novel view	IsoQuant 3.6.2	scored		8	40	20	0.200	0.105	0.348
+held-out	circular_wrap	circle, reads wrapping	Autoref class	real	40	overlap, novel view	overlap, novel view	Bambu 3.12.1	scored		1	40	3	0.025	0.004	0.129
+held-out	fusion	fusion, one chromosome	Autoref class	real	40	overlap	overlap	Autoref operating point	scored		1	40	3	0.025	0.004	0.129
+held-out	fusion	fusion, one chromosome	Autoref class	real	40	overlap	overlap	Autoref unfiltered set	scored		22	40	55	0.550	0.398	0.693
+held-out	fusion	fusion, one chromosome	Autoref class	real	40	overlap	overlap	Autoref full discovery set	scored		22	40	55	0.550	0.398	0.693
+held-out	fusion	fusion, one chromosome	Autoref class	real	40	overlap	overlap	StringTie2 2.2.3	scored		36	40	90	0.900	0.769	0.960
+held-out	fusion	fusion, one chromosome	Autoref class	real	40	overlap	overlap	FLAIR 2.0.0	scored		38	40	95	0.950	0.835	0.986
+held-out	fusion	fusion, one chromosome	Autoref class	real	40	overlap	overlap	IsoQuant 3.6.2	scored		6	40	15	0.150	0.071	0.291
+held-out	fusion	fusion, one chromosome	Autoref class	real	40	overlap	overlap	Bambu 3.12.1	scored		0	40	0	0.000	0.000	0.088
+held-out	fusion	fusion, one chromosome	Autoref class	real	40	overlap, novel view	overlap, novel view	Autoref operating point	scored		1	40	3	0.025	0.004	0.129
+held-out	fusion	fusion, one chromosome	Autoref class	real	40	overlap, novel view	overlap, novel view	Autoref unfiltered set	scored		22	40	55	0.550	0.398	0.693
+held-out	fusion	fusion, one chromosome	Autoref class	real	40	overlap, novel view	overlap, novel view	Autoref full discovery set	scored		22	40	55	0.550	0.398	0.693
+held-out	fusion	fusion, one chromosome	Autoref class	real	40	overlap, novel view	overlap, novel view	StringTie2 2.2.3	scored		36	40	90	0.900	0.769	0.960
+held-out	fusion	fusion, one chromosome	Autoref class	real	40	overlap, novel view	overlap, novel view	FLAIR 2.0.0	scored		37	40	93	0.925	0.801	0.974
+held-out	fusion	fusion, one chromosome	Autoref class	real	40	overlap, novel view	overlap, novel view	IsoQuant 3.6.2	scored		6	40	15	0.150	0.071	0.291
+held-out	fusion	fusion, one chromosome	Autoref class	real	40	overlap, novel view	overlap, novel view	Bambu 3.12.1	scored		0	40	0	0.000	0.000	0.088
+held-out	fusion_trans	fusion, two chromosomes	Autoref class	real	40	overlap	overlap	Autoref operating point	scored		0	40	0	0.000	0.000	0.088
+held-out	fusion_trans	fusion, two chromosomes	Autoref class	real	40	overlap	overlap	Autoref unfiltered set	scored		4	40	10	0.100	0.040	0.231
+held-out	fusion_trans	fusion, two chromosomes	Autoref class	real	40	overlap	overlap	Autoref full discovery set	scored		4	40	10	0.100	0.040	0.231
+held-out	fusion_trans	fusion, two chromosomes	Autoref class	real	40	overlap	overlap	StringTie2 2.2.3	scored		11	40	28	0.275	0.161	0.428
+held-out	fusion_trans	fusion, two chromosomes	Autoref class	real	40	overlap	overlap	FLAIR 2.0.0	scored		15	40	38	0.375	0.242	0.530
+held-out	fusion_trans	fusion, two chromosomes	Autoref class	real	40	overlap	overlap	IsoQuant 3.6.2	scored		2	40	5	0.050	0.014	0.165
+held-out	fusion_trans	fusion, two chromosomes	Autoref class	real	40	overlap	overlap	Bambu 3.12.1	scored		0	40	0	0.000	0.000	0.088
+held-out	fusion_trans	fusion, two chromosomes	Autoref class	real	40	overlap, novel view	overlap, novel view	Autoref operating point	scored		0	40	0	0.000	0.000	0.088
+held-out	fusion_trans	fusion, two chromosomes	Autoref class	real	40	overlap, novel view	overlap, novel view	Autoref unfiltered set	scored		4	40	10	0.100	0.040	0.231
+held-out	fusion_trans	fusion, two chromosomes	Autoref class	real	40	overlap, novel view	overlap, novel view	Autoref full discovery set	scored		4	40	10	0.100	0.040	0.231
+held-out	fusion_trans	fusion, two chromosomes	Autoref class	real	40	overlap, novel view	overlap, novel view	StringTie2 2.2.3	scored		11	40	28	0.275	0.161	0.428
+held-out	fusion_trans	fusion, two chromosomes	Autoref class	real	40	overlap, novel view	overlap, novel view	FLAIR 2.0.0	scored		12	40	30	0.300	0.181	0.454
+held-out	fusion_trans	fusion, two chromosomes	Autoref class	real	40	overlap, novel view	overlap, novel view	IsoQuant 3.6.2	scored		2	40	5	0.050	0.014	0.165
+held-out	fusion_trans	fusion, two chromosomes	Autoref class	real	40	overlap, novel view	overlap, novel view	Bambu 3.12.1	scored		0	40	0	0.000	0.000	0.088
+held-out	novel_isoform	novel isoform	Autoref class	real	240	overlap	overlap	Autoref operating point	scored		85	240	35	0.354	0.296	0.417
+held-out	novel_isoform	novel isoform	Autoref class	real	240	overlap	overlap	Autoref unfiltered set	scored		131	240	55	0.546	0.483	0.608
+held-out	novel_isoform	novel isoform	Autoref class	real	240	overlap	overlap	Autoref full discovery set	scored		131	240	55	0.546	0.483	0.608
+held-out	novel_isoform	novel isoform	Autoref class	real	240	overlap	overlap	StringTie2 2.2.3	scored		119	240	50	0.496	0.433	0.559
+held-out	novel_isoform	novel isoform	Autoref class	real	240	overlap	overlap	FLAIR 2.0.0	scored		119	240	50	0.496	0.433	0.559
+held-out	novel_isoform	novel isoform	Autoref class	real	240	overlap	overlap	IsoQuant 3.6.2	scored		43	240	18	0.179	0.136	0.233
+held-out	novel_isoform	novel isoform	Autoref class	real	240	overlap	overlap	Bambu 3.12.1	scored		18	240	8	0.075	0.048	0.115
+held-out	novel_isoform	novel isoform	Autoref class	real	240	overlap, novel view	overlap, novel view	Autoref operating point	scored		85	240	35	0.354	0.296	0.417
+held-out	novel_isoform	novel isoform	Autoref class	real	240	overlap, novel view	overlap, novel view	Autoref unfiltered set	scored		131	240	55	0.546	0.483	0.608
+held-out	novel_isoform	novel isoform	Autoref class	real	240	overlap, novel view	overlap, novel view	Autoref full discovery set	scored		131	240	55	0.546	0.483	0.608
+held-out	novel_isoform	novel isoform	Autoref class	real	240	overlap, novel view	overlap, novel view	StringTie2 2.2.3	scored		119	240	50	0.496	0.433	0.559
+held-out	novel_isoform	novel isoform	Autoref class	real	240	overlap, novel view	overlap, novel view	FLAIR 2.0.0	scored		96	240	40	0.400	0.340	0.463
+held-out	novel_isoform	novel isoform	Autoref class	real	240	overlap, novel view	overlap, novel view	IsoQuant 3.6.2	scored		43	240	18	0.179	0.136	0.233
+held-out	novel_isoform	novel isoform	Autoref class	real	240	overlap, novel view	overlap, novel view	Bambu 3.12.1	scored		18	240	8	0.075	0.048	0.115
+held-out	pos	intergenic transcript	Autoref class	real	60	overlap	overlap	Autoref operating point	scored		51	60	85	0.850	0.739	0.919
+held-out	pos	intergenic transcript	Autoref class	real	60	overlap	overlap	Autoref unfiltered set	scored		51	60	85	0.850	0.739	0.919
+held-out	pos	intergenic transcript	Autoref class	real	60	overlap	overlap	Autoref full discovery set	scored		53	60	88	0.883	0.778	0.942
+held-out	pos	intergenic transcript	Autoref class	real	60	overlap	overlap	StringTie2 2.2.3	scored		34	60	57	0.567	0.441	0.684
+held-out	pos	intergenic transcript	Autoref class	real	60	overlap	overlap	FLAIR 2.0.0	scored		33	60	55	0.550	0.425	0.669
+held-out	pos	intergenic transcript	Autoref class	real	60	overlap	overlap	IsoQuant 3.6.2	scored		7	60	12	0.117	0.058	0.222
+held-out	pos	intergenic transcript	Autoref class	real	60	overlap	overlap	Bambu 3.12.1	scored		7	60	12	0.117	0.058	0.222
+held-out	pos	intergenic transcript	Autoref class	real	60	overlap, novel view	overlap, novel view	Autoref operating point	scored		51	60	85	0.850	0.739	0.919
+held-out	pos	intergenic transcript	Autoref class	real	60	overlap, novel view	overlap, novel view	Autoref unfiltered set	scored		51	60	85	0.850	0.739	0.919
+held-out	pos	intergenic transcript	Autoref class	real	60	overlap, novel view	overlap, novel view	Autoref full discovery set	scored		53	60	88	0.883	0.778	0.942
+held-out	pos	intergenic transcript	Autoref class	real	60	overlap, novel view	overlap, novel view	StringTie2 2.2.3	scored		34	60	57	0.567	0.441	0.684
+held-out	pos	intergenic transcript	Autoref class	real	60	overlap, novel view	overlap, novel view	FLAIR 2.0.0	scored		33	60	55	0.550	0.425	0.669
+held-out	pos	intergenic transcript	Autoref class	real	60	overlap, novel view	overlap, novel view	IsoQuant 3.6.2	scored		7	60	12	0.117	0.058	0.222
+held-out	pos	intergenic transcript	Autoref class	real	60	overlap, novel view	overlap, novel view	Bambu 3.12.1	scored		7	60	12	0.117	0.058	0.222
+held-out	premrna	pre-mRNA	Autoref class	real	60	overlap	overlap	Autoref operating point	scored		57	60	95	0.950	0.863	0.983
+held-out	premrna	pre-mRNA	Autoref class	real	60	overlap	overlap	Autoref unfiltered set	scored		57	60	95	0.950	0.863	0.983
+held-out	premrna	pre-mRNA	Autoref class	real	60	overlap	overlap	Autoref full discovery set	scored		57	60	95	0.950	0.863	0.983
+held-out	premrna	pre-mRNA	Autoref class	real	60	overlap	overlap	StringTie2 2.2.3	scored		54	60	90	0.900	0.799	0.953
+held-out	premrna	pre-mRNA	Autoref class	real	60	overlap	overlap	FLAIR 2.0.0	scored		59	60	98	0.983	0.911	0.997
+held-out	premrna	pre-mRNA	Autoref class	real	60	overlap	overlap	IsoQuant 3.6.2	scored		0	60	0	0.000	0.000	0.060
+held-out	premrna	pre-mRNA	Autoref class	real	60	overlap	overlap	Bambu 3.12.1	scored		0	60	0	0.000	0.000	0.060
+held-out	premrna	pre-mRNA	Autoref class	real	60	overlap, novel view	overlap, novel view	Autoref operating point	scored		57	60	95	0.950	0.863	0.983
+held-out	premrna	pre-mRNA	Autoref class	real	60	overlap, novel view	overlap, novel view	Autoref unfiltered set	scored		57	60	95	0.950	0.863	0.983
+held-out	premrna	pre-mRNA	Autoref class	real	60	overlap, novel view	overlap, novel view	Autoref full discovery set	scored		57	60	95	0.950	0.863	0.983
+held-out	premrna	pre-mRNA	Autoref class	real	60	overlap, novel view	overlap, novel view	StringTie2 2.2.3	scored		54	60	90	0.900	0.799	0.953
+held-out	premrna	pre-mRNA	Autoref class	real	60	overlap, novel view	overlap, novel view	FLAIR 2.0.0	scored		59	60	98	0.983	0.911	0.997
+held-out	premrna	pre-mRNA	Autoref class	real	60	overlap, novel view	overlap, novel view	IsoQuant 3.6.2	scored		0	60	0	0.000	0.000	0.060
+held-out	premrna	pre-mRNA	Autoref class	real	60	overlap, novel view	overlap, novel view	Bambu 3.12.1	scored		0	60	0	0.000	0.000	0.060
+held-out	splice_intermediate	splice intermediate	Autoref class	real	100	overlap	overlap	Autoref operating point	scored		63	100	63	0.630	0.532	0.718
+held-out	splice_intermediate	splice intermediate	Autoref class	real	100	overlap	overlap	Autoref unfiltered set	scored		66	100	66	0.660	0.563	0.745
+held-out	splice_intermediate	splice intermediate	Autoref class	real	100	overlap	overlap	Autoref full discovery set	scored		66	100	66	0.660	0.563	0.745
+held-out	splice_intermediate	splice intermediate	Autoref class	real	100	overlap	overlap	StringTie2 2.2.3	scored		66	100	66	0.660	0.563	0.745
+held-out	splice_intermediate	splice intermediate	Autoref class	real	100	overlap	overlap	FLAIR 2.0.0	scored		67	100	67	0.670	0.573	0.754
+held-out	splice_intermediate	splice intermediate	Autoref class	real	100	overlap	overlap	IsoQuant 3.6.2	scored		34	100	34	0.340	0.255	0.437
+held-out	splice_intermediate	splice intermediate	Autoref class	real	100	overlap	overlap	Bambu 3.12.1	scored		6	100	6	0.060	0.028	0.125
+held-out	splice_intermediate	splice intermediate	Autoref class	real	100	overlap, novel view	overlap, novel view	Autoref operating point	scored		63	100	63	0.630	0.532	0.718
+held-out	splice_intermediate	splice intermediate	Autoref class	real	100	overlap, novel view	overlap, novel view	Autoref unfiltered set	scored		66	100	66	0.660	0.563	0.745
+held-out	splice_intermediate	splice intermediate	Autoref class	real	100	overlap, novel view	overlap, novel view	Autoref full discovery set	scored		66	100	66	0.660	0.563	0.745
+held-out	splice_intermediate	splice intermediate	Autoref class	real	100	overlap, novel view	overlap, novel view	StringTie2 2.2.3	scored		66	100	66	0.660	0.563	0.745
+held-out	splice_intermediate	splice intermediate	Autoref class	real	100	overlap, novel view	overlap, novel view	FLAIR 2.0.0	scored		66	100	66	0.660	0.563	0.745
+held-out	splice_intermediate	splice intermediate	Autoref class	real	100	overlap, novel view	overlap, novel view	IsoQuant 3.6.2	scored		34	100	34	0.340	0.255	0.437
+held-out	splice_intermediate	splice intermediate	Autoref class	real	100	overlap, novel view	overlap, novel view	Bambu 3.12.1	scored		6	100	6	0.060	0.028	0.125
+held-out	decoy_chimera	chimera, one chromosome	Autoref class	decoy	40	overlap	overlap	Autoref operating point	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_chimera	chimera, one chromosome	Autoref class	decoy	40	overlap	overlap	Autoref unfiltered set	scored		10	40	25	0.250	0.142	0.402
+held-out	decoy_chimera	chimera, one chromosome	Autoref class	decoy	40	overlap	overlap	Autoref full discovery set	scored		10	40	25	0.250	0.142	0.402
+held-out	decoy_chimera	chimera, one chromosome	Autoref class	decoy	40	overlap	overlap	StringTie2 2.2.3	scored		3	40	8	0.075	0.026	0.199
+held-out	decoy_chimera	chimera, one chromosome	Autoref class	decoy	40	overlap	overlap	FLAIR 2.0.0	scored		11	40	28	0.275	0.161	0.428
+held-out	decoy_chimera	chimera, one chromosome	Autoref class	decoy	40	overlap	overlap	IsoQuant 3.6.2	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_chimera	chimera, one chromosome	Autoref class	decoy	40	overlap	overlap	Bambu 3.12.1	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_chimera	chimera, one chromosome	Autoref class	decoy	40	overlap, novel view	overlap, novel view	Autoref operating point	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_chimera	chimera, one chromosome	Autoref class	decoy	40	overlap, novel view	overlap, novel view	Autoref unfiltered set	scored		10	40	25	0.250	0.142	0.402
+held-out	decoy_chimera	chimera, one chromosome	Autoref class	decoy	40	overlap, novel view	overlap, novel view	Autoref full discovery set	scored		10	40	25	0.250	0.142	0.402
+held-out	decoy_chimera	chimera, one chromosome	Autoref class	decoy	40	overlap, novel view	overlap, novel view	StringTie2 2.2.3	scored		3	40	8	0.075	0.026	0.199
+held-out	decoy_chimera	chimera, one chromosome	Autoref class	decoy	40	overlap, novel view	overlap, novel view	FLAIR 2.0.0	not reported							
+held-out	decoy_chimera	chimera, one chromosome	Autoref class	decoy	40	overlap, novel view	overlap, novel view	IsoQuant 3.6.2	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_chimera	chimera, one chromosome	Autoref class	decoy	40	overlap, novel view	overlap, novel view	Bambu 3.12.1	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_chimera_trans	chimera, two chromosomes	Autoref class	decoy	40	overlap	overlap	Autoref operating point	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_chimera_trans	chimera, two chromosomes	Autoref class	decoy	40	overlap	overlap	Autoref unfiltered set	scored		5	40	13	0.125	0.055	0.261
+held-out	decoy_chimera_trans	chimera, two chromosomes	Autoref class	decoy	40	overlap	overlap	Autoref full discovery set	scored		5	40	13	0.125	0.055	0.261
+held-out	decoy_chimera_trans	chimera, two chromosomes	Autoref class	decoy	40	overlap	overlap	StringTie2 2.2.3	scored		15	40	38	0.375	0.242	0.530
+held-out	decoy_chimera_trans	chimera, two chromosomes	Autoref class	decoy	40	overlap	overlap	FLAIR 2.0.0	scored		15	40	38	0.375	0.242	0.530
+held-out	decoy_chimera_trans	chimera, two chromosomes	Autoref class	decoy	40	overlap	overlap	IsoQuant 3.6.2	scored		1	40	3	0.025	0.004	0.129
+held-out	decoy_chimera_trans	chimera, two chromosomes	Autoref class	decoy	40	overlap	overlap	Bambu 3.12.1	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_chimera_trans	chimera, two chromosomes	Autoref class	decoy	40	overlap, novel view	overlap, novel view	Autoref operating point	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_chimera_trans	chimera, two chromosomes	Autoref class	decoy	40	overlap, novel view	overlap, novel view	Autoref unfiltered set	scored		5	40	13	0.125	0.055	0.261
+held-out	decoy_chimera_trans	chimera, two chromosomes	Autoref class	decoy	40	overlap, novel view	overlap, novel view	Autoref full discovery set	scored		5	40	13	0.125	0.055	0.261
+held-out	decoy_chimera_trans	chimera, two chromosomes	Autoref class	decoy	40	overlap, novel view	overlap, novel view	StringTie2 2.2.3	scored		15	40	38	0.375	0.242	0.530
+held-out	decoy_chimera_trans	chimera, two chromosomes	Autoref class	decoy	40	overlap, novel view	overlap, novel view	FLAIR 2.0.0	not reported							
+held-out	decoy_chimera_trans	chimera, two chromosomes	Autoref class	decoy	40	overlap, novel view	overlap, novel view	IsoQuant 3.6.2	scored		1	40	3	0.025	0.004	0.129
+held-out	decoy_chimera_trans	chimera, two chromosomes	Autoref class	decoy	40	overlap, novel view	overlap, novel view	Bambu 3.12.1	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_degraded	5'-truncated copy	Autoref class	decoy	60	overlap	overlap	Autoref operating point	scored		2	60	3	0.033	0.009	0.114
+held-out	decoy_degraded	5'-truncated copy	Autoref class	decoy	60	overlap	overlap	Autoref unfiltered set	scored		43	60	72	0.717	0.592	0.815
+held-out	decoy_degraded	5'-truncated copy	Autoref class	decoy	60	overlap	overlap	Autoref full discovery set	scored		43	60	72	0.717	0.592	0.815
+held-out	decoy_degraded	5'-truncated copy	Autoref class	decoy	60	overlap	overlap	StringTie2 2.2.3	scored		55	60	92	0.917	0.819	0.964
+held-out	decoy_degraded	5'-truncated copy	Autoref class	decoy	60	overlap	overlap	FLAIR 2.0.0	scored		56	60	93	0.933	0.841	0.974
+held-out	decoy_degraded	5'-truncated copy	Autoref class	decoy	60	overlap	overlap	IsoQuant 3.6.2	scored		0	60	0	0.000	0.000	0.060
+held-out	decoy_degraded	5'-truncated copy	Autoref class	decoy	60	overlap	overlap	Bambu 3.12.1	scored		0	60	0	0.000	0.000	0.060
+held-out	decoy_degraded	5'-truncated copy	Autoref class	decoy	60	overlap, novel view	overlap, novel view	Autoref operating point	scored		2	60	3	0.033	0.009	0.114
+held-out	decoy_degraded	5'-truncated copy	Autoref class	decoy	60	overlap, novel view	overlap, novel view	Autoref unfiltered set	scored		43	60	72	0.717	0.592	0.815
+held-out	decoy_degraded	5'-truncated copy	Autoref class	decoy	60	overlap, novel view	overlap, novel view	Autoref full discovery set	scored		43	60	72	0.717	0.592	0.815
+held-out	decoy_degraded	5'-truncated copy	Autoref class	decoy	60	overlap, novel view	overlap, novel view	StringTie2 2.2.3	scored		55	60	92	0.917	0.819	0.964
+held-out	decoy_degraded	5'-truncated copy	Autoref class	decoy	60	overlap, novel view	overlap, novel view	FLAIR 2.0.0	not reported							
+held-out	decoy_degraded	5'-truncated copy	Autoref class	decoy	60	overlap, novel view	overlap, novel view	IsoQuant 3.6.2	scored		0	60	0	0.000	0.000	0.060
+held-out	decoy_degraded	5'-truncated copy	Autoref class	decoy	60	overlap, novel view	overlap, novel view	Bambu 3.12.1	scored		0	60	0	0.000	0.000	0.060
+held-out	decoy_degraded_3p	3'-truncated copy	Autoref class	decoy	60	overlap	overlap	Autoref operating point	scored		5	60	8	0.083	0.036	0.181
+held-out	decoy_degraded_3p	3'-truncated copy	Autoref class	decoy	60	overlap	overlap	Autoref unfiltered set	scored		37	60	62	0.617	0.490	0.729
+held-out	decoy_degraded_3p	3'-truncated copy	Autoref class	decoy	60	overlap	overlap	Autoref full discovery set	scored		37	60	62	0.617	0.490	0.729
+held-out	decoy_degraded_3p	3'-truncated copy	Autoref class	decoy	60	overlap	overlap	StringTie2 2.2.3	scored		58	60	97	0.967	0.886	0.991
+held-out	decoy_degraded_3p	3'-truncated copy	Autoref class	decoy	60	overlap	overlap	FLAIR 2.0.0	scored		59	60	98	0.983	0.911	0.997
+held-out	decoy_degraded_3p	3'-truncated copy	Autoref class	decoy	60	overlap	overlap	IsoQuant 3.6.2	scored		3	60	5	0.050	0.017	0.137
+held-out	decoy_degraded_3p	3'-truncated copy	Autoref class	decoy	60	overlap	overlap	Bambu 3.12.1	scored		0	60	0	0.000	0.000	0.060
+held-out	decoy_degraded_3p	3'-truncated copy	Autoref class	decoy	60	overlap, novel view	overlap, novel view	Autoref operating point	scored		5	60	8	0.083	0.036	0.181
+held-out	decoy_degraded_3p	3'-truncated copy	Autoref class	decoy	60	overlap, novel view	overlap, novel view	Autoref unfiltered set	scored		37	60	62	0.617	0.490	0.729
+held-out	decoy_degraded_3p	3'-truncated copy	Autoref class	decoy	60	overlap, novel view	overlap, novel view	Autoref full discovery set	scored		37	60	62	0.617	0.490	0.729
+held-out	decoy_degraded_3p	3'-truncated copy	Autoref class	decoy	60	overlap, novel view	overlap, novel view	StringTie2 2.2.3	scored		58	60	97	0.967	0.886	0.991
+held-out	decoy_degraded_3p	3'-truncated copy	Autoref class	decoy	60	overlap, novel view	overlap, novel view	FLAIR 2.0.0	not reported							
+held-out	decoy_degraded_3p	3'-truncated copy	Autoref class	decoy	60	overlap, novel view	overlap, novel view	IsoQuant 3.6.2	scored		3	60	5	0.050	0.017	0.137
+held-out	decoy_degraded_3p	3'-truncated copy	Autoref class	decoy	60	overlap, novel view	overlap, novel view	Bambu 3.12.1	scored		0	60	0	0.000	0.000	0.060
+held-out	decoy_nearmiss	splice site wobbled	Autoref class	decoy	59	overlap	overlap	Autoref operating point	scored		0	59	0	0.000	0.000	0.061
+held-out	decoy_nearmiss	splice site wobbled	Autoref class	decoy	59	overlap	overlap	Autoref unfiltered set	scored		38	59	64	0.644	0.517	0.754
+held-out	decoy_nearmiss	splice site wobbled	Autoref class	decoy	59	overlap	overlap	Autoref full discovery set	scored		38	59	64	0.644	0.517	0.754
+held-out	decoy_nearmiss	splice site wobbled	Autoref class	decoy	59	overlap	overlap	StringTie2 2.2.3	scored		53	59	90	0.898	0.795	0.953
+held-out	decoy_nearmiss	splice site wobbled	Autoref class	decoy	59	overlap	overlap	FLAIR 2.0.0	scored		56	59	95	0.949	0.861	0.983
+held-out	decoy_nearmiss	splice site wobbled	Autoref class	decoy	59	overlap	overlap	IsoQuant 3.6.2	scored		3	59	5	0.051	0.017	0.139
+held-out	decoy_nearmiss	splice site wobbled	Autoref class	decoy	59	overlap	overlap	Bambu 3.12.1	scored		0	59	0	0.000	0.000	0.061
+held-out	decoy_nearmiss	splice site wobbled	Autoref class	decoy	59	overlap, novel view	overlap, novel view	Autoref operating point	scored		0	59	0	0.000	0.000	0.061
+held-out	decoy_nearmiss	splice site wobbled	Autoref class	decoy	59	overlap, novel view	overlap, novel view	Autoref unfiltered set	scored		38	59	64	0.644	0.517	0.754
+held-out	decoy_nearmiss	splice site wobbled	Autoref class	decoy	59	overlap, novel view	overlap, novel view	Autoref full discovery set	scored		38	59	64	0.644	0.517	0.754
+held-out	decoy_nearmiss	splice site wobbled	Autoref class	decoy	59	overlap, novel view	overlap, novel view	StringTie2 2.2.3	scored		53	59	90	0.898	0.795	0.953
+held-out	decoy_nearmiss	splice site wobbled	Autoref class	decoy	59	overlap, novel view	overlap, novel view	FLAIR 2.0.0	not reported							
+held-out	decoy_nearmiss	splice site wobbled	Autoref class	decoy	59	overlap, novel view	overlap, novel view	IsoQuant 3.6.2	scored		3	59	5	0.051	0.017	0.139
+held-out	decoy_nearmiss	splice site wobbled	Autoref class	decoy	59	overlap, novel view	overlap, novel view	Bambu 3.12.1	scored		0	59	0	0.000	0.000	0.061
+held-out	decoy_partial_ortholog	partial ortholog	Autoref class	decoy	40	overlap	overlap	Autoref operating point	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_partial_ortholog	partial ortholog	Autoref class	decoy	40	overlap	overlap	Autoref unfiltered set	scored		8	40	20	0.200	0.105	0.348
+held-out	decoy_partial_ortholog	partial ortholog	Autoref class	decoy	40	overlap	overlap	Autoref full discovery set	scored		8	40	20	0.200	0.105	0.348
+held-out	decoy_partial_ortholog	partial ortholog	Autoref class	decoy	40	overlap	overlap	StringTie2 2.2.3	scored		20	40	50	0.500	0.352	0.648
+held-out	decoy_partial_ortholog	partial ortholog	Autoref class	decoy	40	overlap	overlap	FLAIR 2.0.0	scored		21	40	53	0.525	0.375	0.671
+held-out	decoy_partial_ortholog	partial ortholog	Autoref class	decoy	40	overlap	overlap	IsoQuant 3.6.2	scored		1	40	3	0.025	0.004	0.129
+held-out	decoy_partial_ortholog	partial ortholog	Autoref class	decoy	40	overlap	overlap	Bambu 3.12.1	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_partial_ortholog	partial ortholog	Autoref class	decoy	40	overlap, novel view	overlap, novel view	Autoref operating point	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_partial_ortholog	partial ortholog	Autoref class	decoy	40	overlap, novel view	overlap, novel view	Autoref unfiltered set	scored		8	40	20	0.200	0.105	0.348
+held-out	decoy_partial_ortholog	partial ortholog	Autoref class	decoy	40	overlap, novel view	overlap, novel view	Autoref full discovery set	scored		8	40	20	0.200	0.105	0.348
+held-out	decoy_partial_ortholog	partial ortholog	Autoref class	decoy	40	overlap, novel view	overlap, novel view	StringTie2 2.2.3	scored		20	40	50	0.500	0.352	0.648
+held-out	decoy_partial_ortholog	partial ortholog	Autoref class	decoy	40	overlap, novel view	overlap, novel view	FLAIR 2.0.0	not reported							
+held-out	decoy_partial_ortholog	partial ortholog	Autoref class	decoy	40	overlap, novel view	overlap, novel view	IsoQuant 3.6.2	scored		1	40	3	0.025	0.004	0.129
+held-out	decoy_partial_ortholog	partial ortholog	Autoref class	decoy	40	overlap, novel view	overlap, novel view	Bambu 3.12.1	scored		0	40	0	0.000	0.000	0.088
+held-out	decoy_random	random splice-legal chain	Autoref class	decoy	60	overlap	overlap	Autoref operating point	scored		0	60	0	0.000	0.000	0.060
+held-out	decoy_random	random splice-legal chain	Autoref class	decoy	60	overlap	overlap	Autoref unfiltered set	scored		0	60	0	0.000	0.000	0.060
+held-out	decoy_random	random splice-legal chain	Autoref class	decoy	60	overlap	overlap	Autoref full discovery set	scored		0	60	0	0.000	0.000	0.060
+held-out	decoy_random	random splice-legal chain	Autoref class	decoy	60	overlap	overlap	StringTie2 2.2.3	scored		0	60	0	0.000	0.000	0.060
+held-out	decoy_random	random splice-legal chain	Autoref class	decoy	60	overlap	overlap	FLAIR 2.0.0	scored		0	60	0	0.000	0.000	0.060
+held-out	decoy_random	random splice-legal chain	Autoref class	decoy	60	overlap	overlap	IsoQuant 3.6.2	scored		0	60	0	0.000	0.000	0.060
+held-out	decoy_random	random splice-legal chain	Autoref class	decoy	60	overlap	overlap	Bambu 3.12.1	scored		0	60	0	0.000	0.000	0.060
+held-out	decoy_random	random splice-legal chain	Autoref class	decoy	60	overlap, novel view	overlap, novel view	Autoref operating point	scored		0	60	0	0.000	0.000	0.060
+held-out	decoy_random	random splice-legal chain	Autoref class	decoy	60	overlap, novel view	overlap, novel view	Autoref unfiltered set	scored		0	60	0	0.000	0.000	0.060
+held-out	decoy_random	random splice-legal chain	Autoref class	decoy	60	overlap, novel view	overlap, novel view	Autoref full discovery set	scored		0	60	0	0.000	0.000	0.060
+held-out	decoy_random	random splice-legal chain	Autoref class	decoy	60	overlap, novel view	overlap, novel view	StringTie2 2.2.3	scored		0	60	0	0.000	0.000	0.060
+held-out	decoy_random	random splice-legal chain	Autoref class	decoy	60	overlap, novel view	overlap, novel view	FLAIR 2.0.0	scored		0	60	0	0.000	0.000	0.060
+held-out	decoy_random	random splice-legal chain	Autoref class	decoy	60	overlap, novel view	overlap, novel view	IsoQuant 3.6.2	scored		0	60	0	0.000	0.000	0.060
+held-out	decoy_random	random splice-legal chain	Autoref class	decoy	60	overlap, novel view	overlap, novel view	Bambu 3.12.1	scored		0	60	0	0.000	0.000	0.060
+held-out	decoy_species	genome region of another species	Autoref class	decoy	60	overlap	overlap	Autoref operating point	scored		0	60	0	0.000	0.000	0.060
+held-out	decoy_species	genome region of another species	Autoref class	decoy	60	overlap	overlap	Autoref unfiltered set	scored		0	60	0	0.000	0.000	0.060
+held-out	decoy_species	genome region of another species	Autoref class	decoy	60	overlap	overlap	Autoref full discovery set	scored		0	60	0	0.000	0.000	0.060
+held-out	decoy_species	genome region of another species	Autoref class	decoy	60	overlap	overlap	StringTie2 2.2.3	scored		0	60	0	0.000	0.000	0.060
+held-out	decoy_species	genome region of another species	Autoref class	decoy	60	overlap	overlap	FLAIR 2.0.0	scored		0	60	0	0.000	0.000	0.060
+held-out	decoy_species	genome region of another species	Autoref class	decoy	60	overlap	overlap	IsoQuant 3.6.2	scored		0	60	0	0.000	0.000	0.060
+held-out	decoy_species	genome region of another species	Autoref class	decoy	60	overlap	overlap	Bambu 3.12.1	scored		0	60	0	0.000	0.000	0.060
+held-out	decoy_species	genome region of another species	Autoref class	decoy	60	overlap, novel view	overlap, novel view	Autoref operating point	scored		0	60	0	0.000	0.000	0.060
+held-out	decoy_species	genome region of another species	Autoref class	decoy	60	overlap, novel view	overlap, novel view	Autoref unfiltered set	scored		0	60	0	0.000	0.000	0.060
+held-out	decoy_species	genome region of another species	Autoref class	decoy	60	overlap, novel view	overlap, novel view	Autoref full discovery set	scored		0	60	0	0.000	0.000	0.060
+held-out	decoy_species	genome region of another species	Autoref class	decoy	60	overlap, novel view	overlap, novel view	StringTie2 2.2.3	scored		0	60	0	0.000	0.000	0.060
+held-out	decoy_species	genome region of another species	Autoref class	decoy	60	overlap, novel view	overlap, novel view	FLAIR 2.0.0	scored		0	60	0	0.000	0.000	0.060
+held-out	decoy_species	genome region of another species	Autoref class	decoy	60	overlap, novel view	overlap, novel view	IsoQuant 3.6.2	scored		0	60	0	0.000	0.000	0.060
+held-out	decoy_species	genome region of another species	Autoref class	decoy	60	overlap, novel view	overlap, novel view	Bambu 3.12.1	scored		0	60	0	0.000	0.000	0.060

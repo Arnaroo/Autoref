@@ -1,0 +1,5 @@
+GEN_SEED=1031
+FRAG_SEED=2031
+BADREAD_SEED=3031
+SCREEN=no
+GEN_OPTIONS=--n-fus-canonical 0 --n-fus-ee 0 --n-fus-ne 0 --n-fus-ins 0 --n-fus-unpartnered 0 --n-tsv-del 0 --n-tsv-ins 0 --n-tsv-itd 0 --n-tsv-ptd 0 --n-tsv-inv 0 --n-nsv-ee 0 --n-nsv-ne 0 --n-nsv-ri 0 --n-nsv-te 0 --n-nsv-us 0 --n-decoy-tsv-del 0 --n-decoy-tsv-ins 0 --n-decoy-tsv-itd 0 --n-decoy-nsv-ee 0 --n-decoy-nsv-te 0

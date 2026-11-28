@@ -1,0 +1,5 @@
+GEN_SEED=1547
+FRAG_SEED=2547
+BADREAD_SEED=3547
+SCREEN=yes
+GEN_OPTIONS=--species-screen-ident 0.80 --species-oversample 3

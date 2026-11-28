@@ -1,0 +1,23 @@
+collection	output	line	view	calls	calls_restating_annotation_exact	calls_restating_annotation_subchain	calls_restating_annotation_single_exon	calls_removed	calls_kept	real_rows_recovered	real_rows_recovered_by_kept_calls	decoy_rows_called	decoy_rows_called_by_kept_calls	true_calls	true_calls_kept_min	true_calls_kept_max	f1	f1_bound_low	f1_bound_high
+mouse	Autoref operating point	fixed command line	raw	2547	0	12	0	12	2535	830	824	2	2	1777	1765	1771	0.496	0.493	0.493
+mouse	Autoref unfiltered set	fixed command line	raw	5803	0	91	1059	1150	4653	1260	1133	192	110	2486	1336	2359	0.494	0.371	0.516
+mouse	Autoref full discovery set	fixed command line	raw	5836	0	91	1059	1150	4686	1261	1134	192	110	2512	1362	2385	0.496	0.374	0.517
+mouse	StringTie2 2.2.3	fixed line	raw	4651	2103	1046	155	3304	1347	1016	749	197	7	1142	749	875	0.323	0.427	0.452
+mouse	StringTie2 2.2.3	tuned line	raw	4550	2109	1052	157	3318	1232	992	724	197	7	1115	724	847	0.320	0.427	0.451
+mouse	FLAIR 2.0.0	fixed line	raw	4432	1990	1284	126	3400	1032	693	423	223	15	788	423	518	0.229	0.265	0.282
+mouse	FLAIR 2.0.0	tuned line	raw	4063	1990	981	109	3080	983	674	417	223	14	733	417	476	0.229	0.265	0.276
+mouse	IsoQuant 3.6.2	fixed line	novel	3315	2725	169	0	2894	421	484	348	164	0	491	348	355	0.178	0.270	0.271
+mouse	IsoQuant 3.6.2	tuned line	novel	4649	2727	448	8	3183	1466	836	631	189	27	968	631	763	0.271	0.348	0.374
+mouse	Bambu 3.12.1	fixed line	novel	278902	215479	31279	31611	278369	533	902	306	288	1	5967	306	532	0.041	0.227	0.248
+mouse	Bambu 3.12.1	tuned line	novel	284659	215479	36116	31611	283206	1453	1352	550	307	16	7238	550	1437	0.049	0.304	0.405
+Arabidopsis	Autoref operating point	fixed command line	raw	2958	0	21	0	21	2937	933	926	11	9	2132	2111	2125	0.540	0.537	0.538
+Arabidopsis	Autoref unfiltered set	fixed command line	raw	5918	0	286	909	1195	4723	1352	1212	214	114	2859	1664	2719	0.545	0.433	0.568
+Arabidopsis	Autoref full discovery set	fixed command line	raw	5870	0	286	909	1195	4675	1348	1212	214	114	2878	1683	2742	0.549	0.439	0.574
+Arabidopsis	StringTie2 2.2.3	fixed line	raw	3991	2104	518	59	2681	1310	1052	833	219	21	1176	833	957	0.367	0.480	0.505
+Arabidopsis	StringTie2 2.2.3	tuned line	raw	3904	2105	524	61	2690	1214	1039	815	219	16	1151	815	927	0.366	0.483	0.505
+Arabidopsis	FLAIR 2.0.0	fixed line	raw	3880	2091	934	75	3100	780	712	451	236	26	793	451	532	0.252	0.307	0.320
+Arabidopsis	FLAIR 2.0.0	tuned line	raw	3494	2079	586	74	2739	755	689	444	232	26	736	444	491	0.254	0.305	0.312
+Arabidopsis	IsoQuant 3.6.2	fixed line	novel	3050	2321	89	0	2410	640	617	516	174	1	623	516	522	0.238	0.369	0.370
+Arabidopsis	IsoQuant 3.6.2	tuned line	novel	4384	2318	372	4	2694	1690	928	754	194	27	1057	754	883	0.309	0.392	0.419
+Arabidopsis	Bambu 3.12.1	fixed line	novel	54616	41559	1668	10786	54013	603	748	412	248	1	1586	412	602	0.054	0.298	0.320
+Arabidopsis	Bambu 3.12.1	tuned line	novel	61016	41559	7067	10786	59412	1604	1384	690	293	23	3133	690	1581	0.095	0.367	0.483
