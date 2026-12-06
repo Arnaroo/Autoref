@@ -107,6 +107,8 @@ If you use Autoref in published work, please cite:
 
 `CITATION.cff` holds the same reference.
 
+Every release is archived at Zenodo: [doi:10.5281/zenodo.24894871](https://doi.org/10.5281/zenodo.24894871).
+
 ## Licence
 
 The Autoref binaries and this documentation are released under the Creative Commons
