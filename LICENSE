@@ -22,8 +22,8 @@ Plain-language summary. This is not a substitute for the legal text.
     * remove the version banner or this licence text
 
   YOU MUST
-    * attribute the work to "Autoref - Biocodecs, Arnaroo Ribologicals,
-      COMPASS" in any context where Autoref is used or referenced
+    * attribute the work to "Autoref - The authors at Biocodecs" in any
+      context where Autoref is used or referenced
     * keep this licence file, and NOTICE, with any redistributed binary
 
 The Autoref source code is NOT covered by this licence and is NOT
@@ -33,9 +33,13 @@ the binaries keep their own licences, listed in NOTICE. The repository's
 benchmark/ folder is not covered by this licence; it has its own LICENSE
 (MIT) and LICENSE-data (CC BY 4.0).
 
-For commercial licensing, contact the authors via https://biocodecs.org.
+Copyright (C) The authors at Biocodecs
 
-Copyright (c) 2026 Biocodecs, Arnaroo Ribologicals, COMPASS.
+Development of this tool was supported by UWA and CNRS. For commercial use
+or other licensing opportunities, please contact UWA and CNRS.
+
+Companies can try the tool for non-commercial purposes for 2 weeks, after
+which the use will default to commercial and licensing must be sought.
 
 
 =======================================================================

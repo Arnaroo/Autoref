@@ -112,6 +112,9 @@ If you use Autoref in published work, please cite:
 The Autoref binaries and this documentation are released under the Creative Commons
 Attribution-NonCommercial-NoDerivatives 4.0 International licence (`LICENSE`). The source code is
 not distributed. Third-party components linked into the binaries keep their own licences (`NOTICE`).
-For commercial use, contact us through [biocodecs.org](https://biocodecs.org).
 
-Copyright (c) 2026 Biocodecs, Arnaroo Ribologicals, COMPASS.
+Copyright (C) The authors at Biocodecs
+
+Development of this tool was supported by UWA and CNRS. For commercial use or other licensing opportunities, please contact UWA and CNRS.
+
+Companies can try the tool for non-commercial purposes for 2 weeks, after which the use will default to commercial and licensing must be sought.
