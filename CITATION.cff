@@ -11,6 +11,7 @@ abstract: >-
   across runs and thread counts.
 type: software
 version: 1.9.4
+date-released: "2026-12-06"
 license: CC-BY-NC-ND-4.0
 repository-artifact: "https://github.com/Arnaroo/Autoref/releases/tag/v1.9.4"
 url: "https://biocodecs.org/tools"
@@ -51,10 +52,6 @@ preferred-citation:
     - family-names: "Rudler"
       given-names: "Danielle"
       orcid: "https://orcid.org/0000-0002-5540-6548"
-    - family-names: "Zuber"
-      given-names: "Hélène"
-    - family-names: "Gagliardi"
-      given-names: "Dominique"
     - family-names: "Weatheritt"
       given-names: "Robert J."
       orcid: "https://orcid.org/0000-0003-3716-1783"
